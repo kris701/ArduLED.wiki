@@ -18,7 +18,11 @@ The pins that are supported are preset to pin 0 to 7. (These can be changed if d
 
 ## How do i set it up?
 
-![](https://1drv.ms/u/s!ArJpGomxZYodgvNas_lu5V2mSWd9Ew)
+A setup could look like this:
+
+![](https://vkqyzq.db.files.1drv.com/y4m7CMCmcVByC_hQyybX1dscsSj-WJpOVYXa2UqtiIPC9Hg5E5e0Lf5qxI9NG0K7h79Ijus0MBc1lEktMic3WyOwePEP-FYgfyhp1bhPxnvM5swYi7qC2TGpB_4sCyNGtB5SP9O0Ft_HMgKSs2rrsqZ4dAyGf9A2Y09u_qNt8-6kAaV3mj14l57Sr-3GrRKhW40iEWoCvqFybu667O4BOQmEg/examplesetup.png?psid=1)
+
+Where the data pin could be on any of the pins from 0-7
 
 ## Do i need to configure anything in the .ino file?
 
