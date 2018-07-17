@@ -2,9 +2,35 @@ The visualizer is by far the most advanced part of this project. However that al
 
 ![](https://xkr1wa.db.files.1drv.com/y4mVnep7Dq-_mi9hnQcbnWYv1ppZwJCCbD9SYUPctb_O6VIQSbGeN3-U_CEoG6ffOgsyzcX9LvKE_d15bYfAUMK8lCOI6E7YA5PaoJyiy61JabnEv_E0iTuLQWGrISdsbf_FImYBhiCo3dIrrPFIA9-do2H8WcyMQXqMxX9_313_TKySB8G_2AFq73YSX_sO_yJ621Q94W5VSUcYbPFyMQuNw/visualizeroverview.PNG?psid=1)
 
+### Selecting basic audio settings
+
+The first thing to do to get the visualizer working, is selecting some basic settings:
+
 ![](https://xur8wa.db.files.1drv.com/y4mqiNGp28e9U1O1lk2Ki-uokzZtBfAcIlPg2eT3e6UWSyyxu7XYPsGI4c38j6C26sRaBiQ2vY_0aDExd6wo_SL-AoXuXvwugeC9kjfvcf14MLP1s-LvFs95Rpzggqp_CpQh1X0yjT972K028UM48WesKNFpVh2p0fSxxirQ-zdwpccVOczgYIbnG0G5ZQkXmkRS29BW7J3TOTOHKlg6xsD1Q/visualizerpart1.PNG?psid=1)
 
+The first combobox **Select Audio Source** is simply a collection of audio output devices in windows. Here you simply select a source. The next one, **Visualization type** is alle the diffrent types of visualization there is available. Currently there are 5 diffrent options:
+
+- Beat
+- Spectrum Beat
+- Spectrum Wave
+- Beat Wave
+- Full Spectrum
+
+The inner functions of these will be explained further down.
+Next up is the **Visual Samples** box, where you select how many samples of the audio to take. The default is 128, but it can be everything from 0 to BASS.NET dies. It is basically the resolution of the audio sampling that you are defining here. Then comes **Audio Samples** wich is a value in BASS.NET that can be changed, however the value 16384 is the default, and the one that should be used.
+
+### Basic trackbar settings
+
+Then comes three trackbars, that define the settings sensitivity, smoothness and sample time:
+
 ![](https://xur9wa.db.files.1drv.com/y4m-J-uHCS9Lk-KhKAXEh1sA4aKb6WjUWnPbvgjWOT1LG9W0M6zEjLEGH_blCC55Yv_HkeDHXpiukuRGaB16FQHkJQ6gHG9kWP0hMJPJfWBWL9NbZwsdgFT9qa319w2w1H9WarlKSz4t-XNMXoYDpnLw2vjBqtsjcY4BMW1k3eY-xw5-dJQmyvng68uiHKNFOxTonKXCziJGRiiSIHDPmLrww/visualizerpart2.PNG?psid=1)
+
+From the top, the **Sensitivity trackbar** defines a value to multiply the audio input samples with. As a default this setting is 3. The function for how the sensitivity works is as follows:
+
+         YValue = (int)(Sqrt(BASSValue) * SensitivityTrackBar.Value * 255 - 4);
+
+Then comes the **Smoothness trackbar**, this trackbar defines how much the values should be smoothed with. As a default this value is set to 1, since that gives a very direct output with most of the visualization types. How it works is as follows, if the trackbar is at, as an example, 5, then the last 5 readings, is added together and devided by 5. 
+The time between these samples is defined by the next trackbar, the **Sample Time trackbar**, wich tells how many milliseconds there should be, between each sampling of audio. This value can be set down to about 10 ms without trouble, however if the data comes in too fast, the Arduino cant follow up, and potentially crash. 
 
 ![](https://xkr0wa.db.files.1drv.com/y4mMvvhYoFATFreJT3LM-YAfawmZxXk5mIVQKJ2OF9GjgWmkAVs6LfxSeEmYu9ZiLA0UFBE3Q7f1cmKXQQbdtzXb2zdywlKrsdMBPZ7uw1_LIauMvsnuMM_eQ30r6X7VJn26-3NzON4QbrMtrK27qJhUJiO1toAlew5qwEC1bDJJ_W_LbYO2diXPPL7smMzQDtEtggS29pyymP2PbJCR8Kj0w/visualizerpart3.PNG?psid=1)
 
