@@ -1,1 +1,11 @@
-wew
+The main menu is the screen you will be meet with first when you press the ArduLED button.
+
+![](https://v0r0wa.db.files.1drv.com/y4mqJZpQH0MuvnB2hXwQ4gWvq4zfvLB1MqRo-lf2h2yXOgUm143dzp3U6Kub9-x5bExGSMS8oJtgpiojHT085Pcc6eVD-X5v4kZsT-QjDs9_VDuC8APvCuOJoEjnu-B7EaTvfjVO_AzNPLdiekBU7Optt0raNxA_hIUxaBK1047qMcZ_tEyT4x6QQBNLZUoY6F-1eWgHNM5Rd6bEDhfXZta5g/mainmenuwiki.PNG?psid=1)
+
+### Changing modes
+
+First of as described in [the First Startup section](https://github.com/kris701/ArduLED/wiki/First-Startup) you need to connect to the Arduino that you are using. When you have connected, and send the setup, you are then allowed to change modes. This is done by pressing the **combobox right under the Mode label**, where a set of diffrent options are then given. You can then select one, and a menu for that mode will appear.
+
+### Changing languages
+
+This program supports multiple languages, wich can be changed at runtime. Its done by the little **combobox down in the right cornor of the menu screen**. Here you can at any time change the language of the program.
