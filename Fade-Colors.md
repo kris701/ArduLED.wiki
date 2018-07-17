@@ -1,0 +1,44 @@
+This is the simplest function of the program to use.
+It have five options RGB values, fade speed and fade factor:
+
+![](https://vkr8wa.db.files.1drv.com/y4mPSXbNvSBH9ohX0fdtmvmsIZ8QxHqicDlrzQ5o5qLU2-miJdmr09aZ_yxSjIN86gOtgqG_BGC6iwU5jJ-C_ooasH48rC4cGg1wXDaZTQV2m5VfEaLp8uiRh8UUUj-pyvvyJxCqm2HRwoNRAddR2VxK21Cs2kW-P2TW8ILZfJ4mXKaJfiNVk-Udqv65t4RLGkIVokew5d8YNI637H9bImsbQ/fadecolorsexplained.PNG?psid=1)
+
+### RGB Values
+
+The values of the colors Red, Green and Blue are in RGB format. That means that the values are within 0 to 255.
+You can drag these bars up and down the generate diffrent color sets. It automatically sends a color when you lift your mouse button. 
+
+### Fade speed and factor
+
+These two values determin how fast, and how steep the fading is going to be. The function for each color "jump" is as follows:
+
+       ColorJumpR = (PreviousColorR - NewColorR) * FadeFactor
+       ColorJumpG = (PreviousColorG - NewColorG) * FadeFactor
+       ColorJumpB = (PreviousColorB - NewColorB) * FadeFactor
+       CurrentColorR = PreviousColorR - ColorJumpR
+       CurrentColorG = PreviousColorG - ColorJumpG
+       CurrentColorB = PreviousColorB - ColorJumpB
+
+Everytime a jump have been made, the Previous Color values changes to the current colors, and then the function starts from the top again, after a delay, determined by the Fade Speed are made. 
+
+### Example
+
+We can make an example:
+
+       ColorJumpR = (0 - 0) * 0,10 = 0
+       ColorJumpG = (0 - 255) * 0,10 = -25,5
+       ColorJumpB = (0 - 128) * 0,10 = -12,8
+       CurrentColorR = 0 - 0 = 0
+       CurrentColorG = 0 - (-25,5) = 25,5
+       CurrentColorB = 0 - (-12,8) = 12,8
+
+Now that this current jump have been determined, and the new color set, we wait for det delay that have been set by Fade Speed. When that have been done, we do it again, however now the Previous Color values have changed:
+
+       ColorJumpR = (0 - 0) * 0,10 = 0
+       ColorJumpG = (25,5 - 255) * 0,10 = -22,95
+       ColorJumpB = (12,8 - 128) * 0,10 = -11,52
+       CurrentColorR = 0 - 0 = 0
+       CurrentColorG = 25,5 - (-22,95) = 48,45
+       CurrentColorB = 12,8 - (-11,52) = 24,32
+
+As you can see, the jump made foreach time, will get smaller and smaller. This is done until all the Current Color values are equal to the New Color values. 
