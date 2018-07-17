@@ -10,7 +10,7 @@ You can drag these bars up and down the generate diffrent color sets. It automat
 
 ### Fade speed and factor
 
-These two values determin how fast, and how steep the fading is going to be. The function for each color "jump" is as follows:
+These two values, **Fade Speed** and **Fade Factor** determin how fast, and how steep the fading is going to be. The function for each color "jump" is as follows:
 
        ColorJumpR = (PreviousColorR - NewColorR) * FadeFactor
        ColorJumpG = (PreviousColorG - NewColorG) * FadeFactor
