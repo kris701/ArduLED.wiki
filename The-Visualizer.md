@@ -98,11 +98,30 @@ Beat is a the first type. What this does, is taking the previous color value, ex
 Where the Arduino then takes that value, and times it with the LEDs current color.
 
 **Spectrum Beat**
-Works on the same priciple as Beat, however it now uses a spectrum, defined over at the side
+Works on the same priciple as Beat, however it now uses a spectrum, defined from before. This type takes the value from each point in the Beat Zone chart, and the procentage of the maximum, is then multiplied with the RGB value in the Spectrum Beat chart. All the values from each point is then added together, and devided by the amount. This can be described as:
 
-![](https://xkrzwa.db.files.1drv.com/y4mSb9sulhJ8LdYfR_EZTWlmfqKZZwWDWM-IQUZULo1S1J8di020z-M-vRoD7UqXkEQztBUtE4r1HwbxPqYECKp2H1enOa_Ma_h-7I37FUQ9R3jDcvRpzkny454Ny0j6eMpc-HpsBoevc_hLjq6QPcAlde7qHRZ8sDedoJwaeYHi2Rz7eBM3lWMqqQoXq497GlmNTyaYGKCaPdPD69_2cnvBA/visualizerpart4.PNG?psid=1)
+     foreach(Values in Samples)
+       if (Value.Y > TriggerTrackBar.Value)
+          if (Value.X > FromTrackBar.Value)
+            if (Value.X < ToTrackBar.Value)
+              if (ChartValueRed[Value.X].Y <= 255)
+                if (ChartValueRed[Value.X].Y >= 0)
+                  TotalRed += ChartValueGRed[Value.X].Y
+                  RedCount++;
+              if (ChartValueGreen[Value.X].Y <= 255)
+                if (ChartValueGreen[Value.X].Y >= 0)
+                  TotalGreen += ChartValueGreen[Value.X].Y
+                  GreenCount++;
+              if (ChartValueBlue[Value.X].Y <= 255)
+                if (ChartValueBlue[Value.X].Y >= 0)
+                  TotalBlue += ChartValueBlue[Value.X].Y
+                  BlueCount++;
+              Hit++
+     EndRed = TotalRed / RedCount;
+     EndGreen = TotalGreen / GreenCount;
+     EndBlue = TotalBlue / BlueCount;
 
-![](https://xkrywa.db.files.1drv.com/y4mgYEf3nUpx1ebxsoLMwJRAW_zxjovbtma_zh9mjx7sS5W8NMG2nnc8RhRTk6TdOw_c0lCAi14E8o87J53d9q-GChqBilG7ky7acZFeiEv-kqKHx7heNeSbB3Z_K_tZa3ErifyDbcfz738TiGB0WB944vK7TkN1RhYnkeHEL4lMMdGmAcpqjnDkl99to64i9mjevcmVtVRxhxcfgRsrkFyoQ/visualizerpart5.PNG?psid=1)
+Where the EndRed, EndGreen and EndBlue values, are the once thats going to be displayed on all the LEDs.
 
 ![](https://xkr5wa.db.files.1drv.com/y4mmbO0jbu1JiM_VurRsR9IqWU6igKAU3H7jzfjUPXunuoeE2vNjjA6W-AL80bWlQNHJ3ZyvyjdMC_69rAD38i0qwdlArVe2q1jAqoa8HtjS3cO118NsVAfAVe0ABVfgMrdLWDdNKK2Qum7eQ78PnOCg3aw4IubJ03cfFog_sNHiGVyqaFNsPsYm-k6HjhL5Ho41LlRTLSjRgjZos2ECeqt0w/visualizerpart6.PNG?psid=1)
 
