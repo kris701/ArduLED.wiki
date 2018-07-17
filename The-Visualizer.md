@@ -116,12 +116,40 @@ Works on the same priciple as Beat, however it now uses a spectrum, defined from
                 if (ChartValueBlue[Value.X].Y >= 0)
                   TotalBlue += ChartValueBlue[Value.X].Y
                   BlueCount++;
-              Hit++
      EndRed = TotalRed / RedCount;
      EndGreen = TotalGreen / GreenCount;
      EndBlue = TotalBlue / BlueCount;
 
 Where the EndRed, EndGreen and EndBlue values, are the once thats going to be displayed on all the LEDs.
+
+**Spectrum Wave**
+This uses the same spectrum as the Spectrum Beat, however it displays in a wave. Meaning that the series you gave the LEDs in the start, is now used here. What it does is color the first pixel in the series, with the color given from the computer. At the same time, all the LED's color shift a spot, so all the colors move one pixel. This then gives an impression of a wave, hence the name. 
+
+**Beat Wave**
+This one is probably one of the easiest en prettiest of the types. It works in the same way as Spectum Wave, however it is not dependent to give a color, at at certain point. Instead it takes how many total hits there are, and returns the value from the Beat Wave chart. That means that it works almost the same as the Spectrum once, however the function is a bit simpler:
+
+     foreach(Values in Samples)
+       if (Value.Y > TriggerTrackBar.Value)
+          if (Value.X > FromTrackBar.Value)
+            if (Value.X < ToTrackBar.Value)
+              Hit++
+     EndValue = (255 * 3) * (Hit / ToTrackBar.Value - FromTrackBar.Value)
+     EndRed = ChartValueRed[EndValue].Y
+     EndGreen = ChartValueGreen[EndValue].Y
+     EndBlue = ChartValueBlue[EndValue].Y
+     if (EndRed > 255)
+       EndRed = 255
+     if (EndRed < 0)
+       EndRed = 0
+     if (EndGreen > 255)
+       EndGreen = 255
+     if (EndGreen < 0)
+       EndGreen = 0
+     if (EndBlue > 255)
+       EndBlue = 255
+     if (EndBlue < 0)
+       EndBlue = 0
+
 
 ![](https://xkr5wa.db.files.1drv.com/y4mmbO0jbu1JiM_VurRsR9IqWU6igKAU3H7jzfjUPXunuoeE2vNjjA6W-AL80bWlQNHJ3ZyvyjdMC_69rAD38i0qwdlArVe2q1jAqoa8HtjS3cO118NsVAfAVe0ABVfgMrdLWDdNKK2Qum7eQ78PnOCg3aw4IubJ03cfFog_sNHiGVyqaFNsPsYm-k6HjhL5Ho41LlRTLSjRgjZos2ECeqt0w/visualizerpart6.PNG?psid=1)
 
