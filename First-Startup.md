@@ -1,5 +1,3 @@
-![wew](https://weqtzq.db.files.1drv.com/y4mcgp6RKxwywKFch74a8Br0_Eh5_woRZZT4P2X6xCEssN5GA-3q0-OPZlDCfY_yym1Xfb16EJarKRc5kC42skWFNhQmsywzPenshXnGRtO6bqZG0YzlN3kIDWvrVuqYrm2h8FbMg2hiNvhsTuO6QpVL4r5c_5puYzLrb2vPOM2tGwCeJpsxNmkFiIRmgoT0vIN8J0lfMolVsmmc9ZY-uz1ew/visualizersample.gif?psid=1)
-
 The first thing you will see as you start ArduLED, is a loading screen like this one:
 
 ![](https://vkqxzq.db.files.1drv.com/y4mc4StHmx19htGykof7gfB1coX8k5Qg3EUa7ayqtQtsfpoka0OttlFeYVYfrgqjPIxMYwB9FwvgXcoel7GMoNLwxkL2bnx36zZ_6wbvIls354J8bdpXau6t7n82wE8yd5MZgUjZRc0f2wxo9Vlq7KVmEzISpOO8Zo8r8RlkXGBNiQ_H8poehSGfgPpMDfRXESNEGbjctx22rqJ_I77yoP_pQ/loadingscreensample.PNG?psid=1)
