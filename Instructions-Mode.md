@@ -17,4 +17,4 @@ To start the series of instructions, press the **start button** down next to the
 
 ### Saving and loading
 
-In the bottom, you can see two buttons, save instructions and load instructions. They are kinda self explanatory, and is used to save and load a series of instructions. When you save an instruction set, the program will also automatically make a autoload file, wich the program will load automatically at startup.
+In the bottom, you can see two buttons, **save instructions** and **load instructions**. They are kinda self explanatory, and is used to save and load a series of instructions. When you save an instruction set, the program will also automatically make a autoload file, wich the program will load automatically at startup.
