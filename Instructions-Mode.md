@@ -11,6 +11,10 @@ The box down in the left corner, shows the diffrent items that can be added. If 
 
 This means that it is the instruction Fade Colors, the red value is 255, the green is 0, the blue is 0, the fade speed is 10 ms and the fade factor is 0,1.
 
+### Moving and removing instructions
+
+You can move, or remove instructions, by using the **up and down arrows** to the right of the box, and remove by pressing the **X button** of the box.
+
 ### Making it run
 
 To start the series of instructions, press the **start button** down next to the add items panel. You can also make it run in a loop, by checking the **checkbox called loop**. If you want to stop the loop, you can either uncheck the loop checkbox, to let it run the series done and then stop. You can also force it to stop, by pressing the **stop button**, wich the just stops the loop.
