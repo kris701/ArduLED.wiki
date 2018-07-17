@@ -1,1 +1,20 @@
-oh boi
+The visualizer is by far the most advanced part of this project. However that also means that you can make some fairly advanced stuff with it.
+
+![](https://xkr1wa.db.files.1drv.com/y4mVnep7Dq-_mi9hnQcbnWYv1ppZwJCCbD9SYUPctb_O6VIQSbGeN3-U_CEoG6ffOgsyzcX9LvKE_d15bYfAUMK8lCOI6E7YA5PaoJyiy61JabnEv_E0iTuLQWGrISdsbf_FImYBhiCo3dIrrPFIA9-do2H8WcyMQXqMxX9_313_TKySB8G_2AFq73YSX_sO_yJ621Q94W5VSUcYbPFyMQuNw/visualizeroverview.PNG?psid=1)
+
+![](https://xur8wa.db.files.1drv.com/y4mqiNGp28e9U1O1lk2Ki-uokzZtBfAcIlPg2eT3e6UWSyyxu7XYPsGI4c38j6C26sRaBiQ2vY_0aDExd6wo_SL-AoXuXvwugeC9kjfvcf14MLP1s-LvFs95Rpzggqp_CpQh1X0yjT972K028UM48WesKNFpVh2p0fSxxirQ-zdwpccVOczgYIbnG0G5ZQkXmkRS29BW7J3TOTOHKlg6xsD1Q/visualizerpart1.PNG?psid=1)
+
+![](https://xur9wa.db.files.1drv.com/y4m-J-uHCS9Lk-KhKAXEh1sA4aKb6WjUWnPbvgjWOT1LG9W0M6zEjLEGH_blCC55Yv_HkeDHXpiukuRGaB16FQHkJQ6gHG9kWP0hMJPJfWBWL9NbZwsdgFT9qa319w2w1H9WarlKSz4t-XNMXoYDpnLw2vjBqtsjcY4BMW1k3eY-xw5-dJQmyvng68uiHKNFOxTonKXCziJGRiiSIHDPmLrww/visualizerpart2.PNG?psid=1)
+
+![](https://xkr0wa.db.files.1drv.com/y4mMvvhYoFATFreJT3LM-YAfawmZxXk5mIVQKJ2OF9GjgWmkAVs6LfxSeEmYu9ZiLA0UFBE3Q7f1cmKXQQbdtzXb2zdywlKrsdMBPZ7uw1_LIauMvsnuMM_eQ30r6X7VJn26-3NzON4QbrMtrK27qJhUJiO1toAlew5qwEC1bDJJ_W_LbYO2diXPPL7smMzQDtEtggS29pyymP2PbJCR8Kj0w/visualizerpart3.PNG?psid=1)
+
+![](https://xkrzwa.db.files.1drv.com/y4mSb9sulhJ8LdYfR_EZTWlmfqKZZwWDWM-IQUZULo1S1J8di020z-M-vRoD7UqXkEQztBUtE4r1HwbxPqYECKp2H1enOa_Ma_h-7I37FUQ9R3jDcvRpzkny454Ny0j6eMpc-HpsBoevc_hLjq6QPcAlde7qHRZ8sDedoJwaeYHi2Rz7eBM3lWMqqQoXq497GlmNTyaYGKCaPdPD69_2cnvBA/visualizerpart4.PNG?psid=1)
+
+![](https://xkrywa.db.files.1drv.com/y4mgYEf3nUpx1ebxsoLMwJRAW_zxjovbtma_zh9mjx7sS5W8NMG2nnc8RhRTk6TdOw_c0lCAi14E8o87J53d9q-GChqBilG7ky7acZFeiEv-kqKHx7heNeSbB3Z_K_tZa3ErifyDbcfz738TiGB0WB944vK7TkN1RhYnkeHEL4lMMdGmAcpqjnDkl99to64i9mjevcmVtVRxhxcfgRsrkFyoQ/visualizerpart5.PNG?psid=1)
+
+![](https://xkr5wa.db.files.1drv.com/y4mmbO0jbu1JiM_VurRsR9IqWU6igKAU3H7jzfjUPXunuoeE2vNjjA6W-AL80bWlQNHJ3ZyvyjdMC_69rAD38i0qwdlArVe2q1jAqoa8HtjS3cO118NsVAfAVe0ABVfgMrdLWDdNKK2Qum7eQ78PnOCg3aw4IubJ03cfFog_sNHiGVyqaFNsPsYm-k6HjhL5Ho41LlRTLSjRgjZos2ECeqt0w/visualizerpart6.PNG?psid=1)
+
+
+
+
+
