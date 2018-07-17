@@ -150,10 +150,9 @@ This one is probably one of the easiest en prettiest of the types. It works in t
      if (EndBlue < 0)
        EndBlue = 0
 
+**Full Spectrum**
+This last visualization type is kinda special. It requires a special kind of setup do look good. What this does is split the series up, in sections thats as long as defined here:
 
 ![](https://xkr5wa.db.files.1drv.com/y4mmbO0jbu1JiM_VurRsR9IqWU6igKAU3H7jzfjUPXunuoeE2vNjjA6W-AL80bWlQNHJ3ZyvyjdMC_69rAD38i0qwdlArVe2q1jAqoa8HtjS3cO118NsVAfAVe0ABVfgMrdLWDdNKK2Qum7eQ78PnOCg3aw4IubJ03cfFog_sNHiGVyqaFNsPsYm-k6HjhL5Ho41LlRTLSjRgjZos2ECeqt0w/visualizerpart6.PNG?psid=1)
 
-
-
-
-
+The strip is then split into sectrions, that describe a section of the Beat Zone. It would be a good idear not to have the visualizastion samples to 128, since that would be a LOT of sections. These sections then display what the Beat Zone shows. It would work best, if you have a lot of strips thats form a pattern resembling a spectrum. Be carefull with how many visualization samples you have, since it can easily crash the Arduino, if set too high.
