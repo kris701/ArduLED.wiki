@@ -49,6 +49,57 @@ The graph shows what the current audio input values are. To the left of the grap
 
 If that TriggerValue is then higher or lower than the specified ranges, the trigger level will increse or decrese with it.
 
+### Configuring the spectrums
+
+There are two modifyable spectrums, one for Spectrum Beat/Wave and one for Wave Beat:
+![](https://xkrzwa.db.files.1drv.com/y4mSb9sulhJ8LdYfR_EZTWlmfqKZZwWDWM-IQUZULo1S1J8di020z-M-vRoD7UqXkEQztBUtE4r1HwbxPqYECKp2H1enOa_Ma_h-7I37FUQ9R3jDcvRpzkny454Ny0j6eMpc-HpsBoevc_hLjq6QPcAlde7qHRZ8sDedoJwaeYHi2Rz7eBM3lWMqqQoXq497GlmNTyaYGKCaPdPD69_2cnvBA/visualizerpart4.PNG?psid=1)
+![](https://xkrywa.db.files.1drv.com/y4mgYEf3nUpx1ebxsoLMwJRAW_zxjovbtma_zh9mjx7sS5W8NMG2nnc8RhRTk6TdOw_c0lCAi14E8o87J53d9q-GChqBilG7ky7acZFeiEv-kqKHx7heNeSbB3Z_K_tZa3ErifyDbcfz738TiGB0WB944vK7TkN1RhYnkeHEL4lMMdGmAcpqjnDkl99to64i9mjevcmVtVRxhxcfgRsrkFyoQ/visualizerpart5.PNG?psid=1)
+
+Here we will only go through how to use the inputs, how they influence the output, comes down in the bottom. However, each chart shows two series, Red, Green and Blue. These three lines have an input each, in these inputs, you can put in diffrent functions, on how you want to show these diffrent colors. It can understand functions that only include ()^*/+-. Any other inputs (such as Cos or Euters) will give an error. You can not only have one function her series, you can also use piecewice. The usage of this is as follows:
+
+        PW[The Function:FromX:ToX]
+
+Using the PW in the input, negates everything else thats not inside a PW. That means that if you wrote:
+
+        PW[x * 2:0:255] + 10 * x
+
+The last part would be ignored, and only the PW function will be shown. You can have multiple PW's. There is no need for a spacer or anything between them, it could be as follows:
+
+        PW[The Function:FromX:ToX]PW[The Function:FromX:ToX]PW[The Function:FromX:ToX]
+
+or
+
+        PW[The Function:FromX:ToX] PW[The Function:FromX:ToX] PW[The Function:FromX:ToX]
+
+Then there is also a checkbox, that says **Auto Scale Values**, what this does, is if a function gets higher than 255 (wich is the maximum in RGB) it will just set that point to be 255. The same goes if the value is less than 0, it would just be set to 0. If you do not use auto scale, then the values higher than 255 and those lower than 0 will be ignored.
+
+With this you can make some fairly interesting functions, that display in its own unique way.
+
+### The diffrent Visualization Types
+
+As said earlier, there are five diffrent visualization types:
+
+- Beat
+- Spectrum Beat
+- Spectrum Wave
+- Beat Wave
+- Full Spectrum
+
+**Beat**
+Beat is a the first type. What this does, is taking the previous color value, example from Fade Colors, and light it up, with a procentage of the beat. With that, all the LEDs will have the same color. The function for this, is as follows:
+
+     foreach(Values in Samples)
+       if (Value.Y > TriggerTrackBar.Value)
+          if (Value.X > FromTrackBar.Value)
+            if (Value.X < ToTrackBar.Value)
+              Hit++
+     OutValuePercantage = Hit / (BeatZoneToTrackBar.Value - BeatZoneFromTrackBar.Value)
+
+Where the Arduino then takes that value, and times it with the LEDs current color.
+
+**Spectrum Beat**
+Works on the same priciple as Beat, however it now uses a spectrum, defined over at the side
+
 ![](https://xkrzwa.db.files.1drv.com/y4mSb9sulhJ8LdYfR_EZTWlmfqKZZwWDWM-IQUZULo1S1J8di020z-M-vRoD7UqXkEQztBUtE4r1HwbxPqYECKp2H1enOa_Ma_h-7I37FUQ9R3jDcvRpzkny454Ny0j6eMpc-HpsBoevc_hLjq6QPcAlde7qHRZ8sDedoJwaeYHi2Rz7eBM3lWMqqQoXq497GlmNTyaYGKCaPdPD69_2cnvBA/visualizerpart4.PNG?psid=1)
 
 ![](https://xkrywa.db.files.1drv.com/y4mgYEf3nUpx1ebxsoLMwJRAW_zxjovbtma_zh9mjx7sS5W8NMG2nnc8RhRTk6TdOw_c0lCAi14E8o87J53d9q-GChqBilG7ky7acZFeiEv-kqKHx7heNeSbB3Z_K_tZa3ErifyDbcfz738TiGB0WB944vK7TkN1RhYnkeHEL4lMMdGmAcpqjnDkl99to64i9mjevcmVtVRxhxcfgRsrkFyoQ/visualizerpart5.PNG?psid=1)
