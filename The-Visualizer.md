@@ -38,7 +38,16 @@ This is the part of the visualizer, where you decide wich values to include, and
 
 ![](https://xkr0wa.db.files.1drv.com/y4mMvvhYoFATFreJT3LM-YAfawmZxXk5mIVQKJ2OF9GjgWmkAVs6LfxSeEmYu9ZiLA0UFBE3Q7f1cmKXQQbdtzXb2zdywlKrsdMBPZ7uw1_LIauMvsnuMM_eQ30r6X7VJn26-3NzON4QbrMtrK27qJhUJiO1toAlew5qwEC1bDJJ_W_LbYO2diXPPL7smMzQDtEtggS29pyymP2PbJCR8Kj0w/visualizerpart3.PNG?psid=1)
 
-The graph shows what the current audio input values are. To the left of the graph, is the trigger level settings. Trigger level is there to tell at wich height in Y values the samples have to get, to be included in an output. This trigger value can be between 0 and 255. The **Trigger Level Trackbar** can be changed manually, or you can check the **Auto Trigger checkbox**, this will then automatically take control of the trigger level. Its maximum and minimum values can be set right next to the Trigger Level trackbar. Right under the Beat Zone graph, you can select what X values to include and exclude, by dragging the **Two Trackbars**. These tell from what value on the graph, to what value of the graph to take from. All these va
+The graph shows what the current audio input values are. To the left of the graph, is the trigger level settings. Trigger level is there to tell at wich height in Y values the samples have to get, to be included in an output. This trigger value can be between 0 and 255. The **Trigger Level Trackbar** can be changed manually, or you can check the **Auto Trigger checkbox**, this will then automatically take control of the trigger level. Its maximum and minimum values can be set right next to the Trigger Level trackbar. Right under the Beat Zone graph, you can select what X values to include and exclude, by dragging the **From and To Trackbars**. These tell from what value on the graph, to what value of the graph to take from. In the bottom, theres to more boxes, these decide what values need to be exceded to change the auto trigger level. The value can be seen in the bottom right cornor. The function to determine the current trigger value is as following:
+
+     foreach(Values in Samples)
+       if (Value.Y > TriggerTrackBar.Value)
+          if (Value.X > FromTrackBar.Value)
+            if (Value.X < ToTrackBar.Value)
+              Hit++
+     TriggerValue = (Hit / (ToTrackBar.Value - FromTrackBar.Value)) * (255 * 3)
+
+If that TriggerValue is then higher or lower than the specified ranges, the trigger level will increse or decrese with it.
 
 ![](https://xkrzwa.db.files.1drv.com/y4mSb9sulhJ8LdYfR_EZTWlmfqKZZwWDWM-IQUZULo1S1J8di020z-M-vRoD7UqXkEQztBUtE4r1HwbxPqYECKp2H1enOa_Ma_h-7I37FUQ9R3jDcvRpzkny454Ny0j6eMpc-HpsBoevc_hLjq6QPcAlde7qHRZ8sDedoJwaeYHi2Rz7eBM3lWMqqQoXq497GlmNTyaYGKCaPdPD69_2cnvBA/visualizerpart4.PNG?psid=1)
 
