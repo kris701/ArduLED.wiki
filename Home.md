@@ -1,5 +1,5 @@
 Welcome to the ArduLED wiki!
-All you need to know about this program, should all be in this guide!
+All you need to know about this program, should all be in this wiki!
 Lets start with a little showof of what this can do:
 
 ### Fade Colors!
