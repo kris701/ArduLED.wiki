@@ -42,3 +42,11 @@ Now that this current jump have been determined, and the new color set, we wait 
        CurrentColorB = 12,8 - (-11,52) = 24,32
 
 As you can see, the jump made foreach time, will get smaller and smaller. This is done until all the Current Color values are equal to the New Color values. 
+
+### Brightness
+
+The brightness level is determined from the computer, out of the RGB values. It is determined as folows:
+
+       Brighness = ((NewColorR + NewColorG + NewColorB) / (3 * 255)) * 100
+
+Where the 3 * 255 is the maximum brightness the LEDs can show.
