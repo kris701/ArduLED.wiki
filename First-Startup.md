@@ -20,5 +20,6 @@ When all these options are good, you can press Add Strip, this will generate a b
 When the transfer state is complete, and if you configures your setup correctly, all the LEDs should light up, in the series given. Then the program will switch over to **Fade Colors** mode, wich is located in the main menu panel. From here you can send a command to the Arduino, regarding what color it should fade over to, as well as the delay between fade steps, and the factor to fade with.
 
 The program also allows the as many of the same "software ID" on different hardware ID´s, this means that you can create strips that light up simultaneously or one strip with one centre where the light starts, instead of the leds starting from the end. This is demonstrated on the picture below:
+
 ![](https://x0o90a.db.files.1drv.com/y4mXJeaFVxak1ybWvizD32RB5UrUmic2iOVJ14M1S_sqppxMx8gf8cMuhzm2nS24dCV9_b3P6RGUrnlXgA8BPjZ_JQzw-knnNIhIXWvyc8mT44YqKSVNjZ918eOMHQiCNxJg11IPMj-MAlpXFqWXSX4ttS3wiWqp-4adx4HjzLY2hLVSdufpnekepaaeGOcaQvXtWdlvcNrLUUwpSIIi2BYhg/wikimultipleled.png?psid=1)
 For best performance, it is recomended to define individual strips for each part that contains a multiple "software ID", as shown on the picture above. 
