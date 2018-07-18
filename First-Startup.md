@@ -23,4 +23,6 @@ The program also allows the as many of the same "software ID" on different hardw
 
 ![](https://x0o90a.db.files.1drv.com/y4mXJeaFVxak1ybWvizD32RB5UrUmic2iOVJ14M1S_sqppxMx8gf8cMuhzm2nS24dCV9_b3P6RGUrnlXgA8BPjZ_JQzw-knnNIhIXWvyc8mT44YqKSVNjZ918eOMHQiCNxJg11IPMj-MAlpXFqWXSX4ttS3wiWqp-4adx4HjzLY2hLVSdufpnekepaaeGOcaQvXtWdlvcNrLUUwpSIIi2BYhg/wikimultipleled.png?psid=1)
 
-For best performance, it is recomended to define individual strips for each part that contains a multiple "software ID", as shown on the picture above.
+For best performance, it is recomended to define individual strips for each part that contains a multiple "software ID", as shown on the picture above. This can make a wonderful setup, like this one:
+
+![](https://vnvcqq.db.files.1drv.com/y4mFHE6C02IR04XVmfqUiOTwDYFHK34_CcjS4Hmpml-nh8gugMoXaOyX564caLH9KiD27N_2Z5qmDHvQQze5X5RlqaEbTKQxovOxPPf7cXwiAMdu8Ekx9ZLkbYT9lIwE3-zrwhhMtGuvMhJCBjp9hI4I2rKqAtFstOBogAt09NWsORGf5A4RQ8uWxW5hK2xyZIsWCj-PF-XOBq_InnaRM29jg/sample.gif?psid=1)
