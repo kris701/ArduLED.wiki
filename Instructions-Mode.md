@@ -7,9 +7,9 @@ In this mode, you can make a set of instructions for the LEDs to be run in the b
 
 The box down in the left corner, shows the diffrent items that can be added. If you click on them, the box right of it, will display the settings that can be made for the item. As an example, fade colors settings are the same as from the menu. When you have some settings you like, you can press the **Add button**, and a panel with that instruction will appear, as well as the info related to that instruction. For fade colors, a instruction could look like this:
 
-       Fade Colors : 255 : 0 : 0 : 10 : 0,1
+       Fade Colors : 0 : -1 : 255 : 0 : 0 : 10 : 0,1
 
-This means that it is the instruction Fade Colors, the red value is 255, the green is 0, the blue is 0, the fade speed is 10 ms and the fade factor is 0,1.
+This means that it is the instruction Fade Colors, from LED ID 0, to the last LED, the red value is 255, the green is 0, the blue is 0, the fade speed is 10 ms and the fade factor is 0,1.
 
 ### Moving and removing instructions
 
