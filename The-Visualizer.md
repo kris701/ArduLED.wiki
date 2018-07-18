@@ -1,6 +1,6 @@
 The visualizer is by far the most advanced part of this project. However that also means that you can make some fairly advanced stuff with it.
 
-![](https://xkr1wa.db.files.1drv.com/y4mVnep7Dq-_mi9hnQcbnWYv1ppZwJCCbD9SYUPctb_O6VIQSbGeN3-U_CEoG6ffOgsyzcX9LvKE_d15bYfAUMK8lCOI6E7YA5PaoJyiy61JabnEv_E0iTuLQWGrISdsbf_FImYBhiCo3dIrrPFIA9-do2H8WcyMQXqMxX9_313_TKySB8G_2AFq73YSX_sO_yJ621Q94W5VSUcYbPFyMQuNw/visualizeroverview.PNG?psid=1)
+![](https://vnvwqq.db.files.1drv.com/y4mQmYO0a7cclEAZi8fKcrXptNeptwstWldHn-hh1F3bbsUCny3VnPGrGNLGhh_TA1wobBGr2o2jp-63yZ7l87qSljEZxkpBiP8k3oZfLaYrYDqpe_Vg0gby7G5GtOQCtyRsHq0IjSSHonT3a4osBlH1LCpym0ecXufn2KuCJnh7oCMfTKRH0DRLghTqcBgxZyIXV5PYDjkjNmDwSP4pq0VZA/visualizergif.gif?psid=1)
 
 ### Selecting basic audio settings
 
