@@ -1,6 +1,6 @@
 In this panel you can control an individual LED. 
 
-![](https://xur2wa.db.files.1drv.com/y4mcvEznlnIuuyT8TdJLNZrQcducDR2kazKd5L5FDCM3eBTH8SwxWCTp8TErwV8q_uLT9fksusjX0FsEpM87anGCRODljJC41rLunJ2m-tMGXZaL7VkdI4WF2ycjQy_GkuGKL-jslH6za1Tw-ZWO_ZuJQjE5DcvAtibrKqXoS-4PNKfS9HYiDcuVB_bqP6_ILgWmRyPg1jHoO0eEvo80HOpnQ/individualledcontrolsample.PNG?psid=1)
+![](https://vnvyqq.db.files.1drv.com/y4mJKk88ocsro2UZqXCudv3T2NY3cnIciFNgAYchlfiyFZRcyb4_wdS9BNGNlRBIvuOoErpIMsCN4qaHlr45Nh-cDem7HlsWv5ZVC4xsx58ZXCwCW3LhDPyM6xfS8j3uDvCWmX-JpGJIemfXHEjRIJGUjipyikMf_JRW8XmmTozbrwfGVlUuh-HpXR9myUuKltp-OEf5MHFzhb9w890dfx35w/individualcolorsgif.gif?download&psid=1)
 
 ### The setup
 
