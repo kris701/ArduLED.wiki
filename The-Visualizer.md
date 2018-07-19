@@ -71,6 +71,9 @@ or
 
         PW[The Function:FromX:ToX] PW[The Function:FromX:ToX] PW[The Function:FromX:ToX]
 
+![](https://w9vktg.db.files.1drv.com/y4mpuOm-fWO_xyRG-CjJeEU-cZooc1j569Y9eUBSFKQxB5dcYiRQTI_-uGFiqdQ8ukwVV_99kPMWl9-WshXzZ-JS-pUEil39sIRD7UvlK0-s_N5lBaXG5qR0YWK23fJJaV1zMsfelebCuu48I9xGqLcflldJZ2Deyk-Aa4uekG87Uj-y5nkeCWeFrmfQnP-0jj94CBST25OM45IF2o5RH-_OA/PWsample.gif?psid=1)
+_This is an example with the input PW[x*1:0:100] PW[x*2 - 100:100:765]_
+
 Then there is also a checkbox, that says **Auto Scale Values**, what this does, is if a function gets higher than 255 (wich is the maximum in RGB) it will just set that point to be 255. The same goes if the value is less than 0, it would just be set to 0. If you do not use auto scale, then the values higher than 255 and those lower than 0 will be ignored.
 
 With this you can make some fairly interesting functions, that display in its own unique way.
@@ -153,6 +156,6 @@ This one is probably one of the easiest en prettiest of the types. It works in t
 **Full Spectrum**
 This last visualization type is kinda special. It requires a special kind of setup do look good. What this does is split the series up, in sections thats as long as defined here:
 
-![](https://xkr5wa.db.files.1drv.com/y4mmbO0jbu1JiM_VurRsR9IqWU6igKAU3H7jzfjUPXunuoeE2vNjjA6W-AL80bWlQNHJ3ZyvyjdMC_69rAD38i0qwdlArVe2q1jAqoa8HtjS3cO118NsVAfAVe0ABVfgMrdLWDdNKK2Qum7eQ78PnOCg3aw4IubJ03cfFog_sNHiGVyqaFNsPsYm-k6HjhL5Ho41LlRTLSjRgjZos2ECeqt0w/visualizerpart6.PNG?psid=1)
+![](https://w9vrtg.db.files.1drv.com/y4mtIX9bUAo6C3A48A4fmHUCDMspda3VvV12z6fu3aTeWO69kVz1bdLUB70ZA3usOU_1SL9YRagxOoh4fUNA4mKr8omGiKP0cgZ1rK2rtkGoM3EukQ-ZVSP2QjYUtDjMDoKyXw57FPFaJiuUa6BZOrmkU5ft3l5kAxgUdI2saewvVb1ufbzZrTwlESS6uEm8Krz0efB7pVyN0KfxMGX2RgYrw/visualizerpart6gif.gif?psid=1)
 
 The strip is then split into sectrions, that describe a section of the Beat Zone. It would be a good idear not to have the visualizastion samples to 128, since that would be a LOT of sections. These sections then display what the Beat Zone shows. It would work best, if you have a lot of strips thats form a pattern resembling a spectrum. Be carefull with how many visualization samples you have, since it can easily crash the Arduino, if set too high.
