@@ -90,6 +90,7 @@ As said earlier, there are five diffrent visualization types:
 - Full Spectrum
 
 **Beat**
+
 Beat is a the first type. What this does, is taking the previous color value, example from Fade Colors, and light it up, with a procentage of the beat. With that, all the LEDs will have the same color. The function for this, is as follows:
 
      foreach(Values in Samples)
@@ -102,6 +103,7 @@ Beat is a the first type. What this does, is taking the previous color value, ex
 Where the Arduino then takes that value, and times it with the LEDs current color.
 
 **Spectrum Beat**
+
 Works on the same priciple as Beat, however it now uses a spectrum, defined from before. This type takes the value from each point in the Beat Zone chart, and the procentage of the maximum, is then multiplied with the RGB value in the Spectrum Beat chart. All the values from each point is then added together, and devided by the amount. This can be described as:
 
      foreach(Values in Samples)
@@ -127,9 +129,11 @@ Works on the same priciple as Beat, however it now uses a spectrum, defined from
 Where the EndRed, EndGreen and EndBlue values, are the once thats going to be displayed on all the LEDs.
 
 **Spectrum Wave**
+
 This uses the same spectrum as the Spectrum Beat, however it displays in a wave. Meaning that the series you gave the LEDs in the start, is now used here. What it does is color the first pixel in the series, with the color given from the computer. At the same time, all the LED's color shift a spot, so all the colors move one pixel. This then gives an impression of a wave, hence the name. 
 
 **Beat Wave**
+
 This one is probably one of the easiest en prettiest of the types. It works in the same way as Spectum Wave, however it is not dependent to give a color, at at certain point. Instead it takes how many total hits there are, and returns the value from the Beat Wave chart. That means that it works almost the same as the Spectrum once, however the function is a bit simpler:
 
      foreach(Values in Samples)
@@ -155,6 +159,7 @@ This one is probably one of the easiest en prettiest of the types. It works in t
        EndBlue = 0
 
 **Full Spectrum**
+
 This last visualization type is kinda special. It requires a special kind of setup do look good. What this does is split the series up, in sections thats as long as defined here:
 
 ![](https://w9vrtg.db.files.1drv.com/y4mtIX9bUAo6C3A48A4fmHUCDMspda3VvV12z6fu3aTeWO69kVz1bdLUB70ZA3usOU_1SL9YRagxOoh4fUNA4mKr8omGiKP0cgZ1rK2rtkGoM3EukQ-ZVSP2QjYUtDjMDoKyXw57FPFaJiuUa6BZOrmkU5ft3l5kAxgUdI2saewvVb1ufbzZrTwlESS6uEm8Krz0efB7pVyN0KfxMGX2RgYrw/visualizerpart6gif.gif?psid=1)
