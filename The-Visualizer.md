@@ -48,6 +48,7 @@ The graph shows what the current audio input values are. To the left of the grap
      TriggerValue = (Hit / (ToTrackBar.Value - FromTrackBar.Value)) * (255 * 3)
 
 If that TriggerValue is then higher or lower than the specified ranges, the trigger level will increse or decrese with it.
+Down in the bottom you can also select from wich series ID to what series ID to visualize on. As a default it is set from 0 to -1, where -1 simply indicates all of the series. If the LEDs are excluded, lets say you have 50 LEDs and you wanna visualize from 0 to 25, then the rest of the LEDs will just display the color from before, and not change.
 
 ### Configuring the spectrums
 
