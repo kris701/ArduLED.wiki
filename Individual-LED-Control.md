@@ -4,7 +4,7 @@ In this panel you can control an individual LED.
 
 ### The setup
 
-The setup in this panel, is the same as was put in the [Configure Setup section](https://github.com/kris701/ArduLED/wiki/First-Startup). However there is not only the series that is being used, shown as buttons.
+The setup in this panel, is the same as was put in the [Configure Setup section](https://github.com/kris701/ArduLED/wiki/First-Startup). However the hardware ID's are now shown as buttons.
 
 ### Sending Colors
 
