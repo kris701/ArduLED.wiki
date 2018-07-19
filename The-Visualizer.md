@@ -73,7 +73,7 @@ or
 
 ![](https://w9vktg.db.files.1drv.com/y4mpuOm-fWO_xyRG-CjJeEU-cZooc1j569Y9eUBSFKQxB5dcYiRQTI_-uGFiqdQ8ukwVV_99kPMWl9-WshXzZ-JS-pUEil39sIRD7UvlK0-s_N5lBaXG5qR0YWK23fJJaV1zMsfelebCuu48I9xGqLcflldJZ2Deyk-Aa4uekG87Uj-y5nkeCWeFrmfQnP-0jj94CBST25OM45IF2o5RH-_OA/PWsample.gif?psid=1)
 
-_This is an example with the input "PW[ x*1 : 0 : 100 ] PW[ x*2 - 100 : 100 : 765]"_
+_This is an example with the input "PW[ x * 1 : 0 : 100 ] PW[ x * 2 - 100 : 100 : 765]"_
 
 Then there is also a checkbox, that says **Auto Scale Values**, what this does, is if a function gets higher than 255 (wich is the maximum in RGB) it will just set that point to be 255. The same goes if the value is less than 0, it would just be set to 0. If you do not use auto scale, then the values higher than 255 and those lower than 0 will be ignored.
 
