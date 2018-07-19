@@ -8,7 +8,7 @@ When it fades away, after it have loaded the porgram, a little box will appear u
 
 This is the main menu button for the program. Press the button, and you are met with this screen:
 
-![](https://v0qpzq.db.files.1drv.com/y4m5b8JubVt2vgvUeKIF1tqPu8kW3nmDMwMD_2xcZEGbs11DI2GkbVi_3v7pGspxWsrmJlELFAKGKYOXw6MUVFOUZuV-yrZ3JyL4hdePrUjJPrsnnfsGggbJCAK6O6ReAVJtKIK9ossyFwmmjJ6TZo8vWXgN7puV02J-IDVWxXxxmuhAbL6YeeTTcVBY1OAS7QRJSxbHHeXa06JCxWAT_y7Gg/menusample.PNG?psid=1)
+![](https://vtvptg.db.files.1drv.com/y4mtqdlaWKFYnIKKYevqMbG-9BYzMVi8u4pfuV81t1ks4a_U8bbafqfHEIf4jZHMyf8rn3GQGGctCAhc8yTTk03fpclMcCg-mo1ZdxPNglbyaCm1ZG4NQGnWjr4mgL-OBk9sdG00UXbibl36X7g7VSTAYq8Q4gV4v0ras3YZqW8_xz34IVGjC6WQb1oCJEt2boaEsemJ6g6sD0CKqqF69aawQ/pressmenu.gif?psid=1)
 
 Here the first thing you should do, is connect to the COM port, that your Arduino is on. After you have pressed connect, a configuration screen will pop up after the PC have recived a signal from the Arduino:
 
