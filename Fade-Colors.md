@@ -1,7 +1,7 @@
 This is the simplest function of the program to use.
 It have five options RGB values, fade speed and fade factor:
 
-![](https://vkr8wa.db.files.1drv.com/y4mPSXbNvSBH9ohX0fdtmvmsIZ8QxHqicDlrzQ5o5qLU2-miJdmr09aZ_yxSjIN86gOtgqG_BGC6iwU5jJ-C_ooasH48rC4cGg1wXDaZTQV2m5VfEaLp8uiRh8UUUj-pyvvyJxCqm2HRwoNRAddR2VxK21Cs2kW-P2TW8ILZfJ4mXKaJfiNVk-Udqv65t4RLGkIVokew5d8YNI637H9bImsbQ/fadecolorsexplained.PNG?psid=1)
+![](https://wtvrtg.db.files.1drv.com/y4mmOz3rrEAaU-n8Fif86h1sRmE1aGd3a2czC73jkRsTkTw8ssHsKnwFSEnDAfFX_vytrIk6vcdIAQ4poeA9ZtS2K0gUz-xOxTArkNngCECoYEPvti2DM7_ZcFhPsKVq-VrM3HmHsMvHqyd9W58scYTgbkDI2wo5FetVs0SO581nTczjDU_z3vZYtE5Amri-1y2AmCJfNnP0lGwmqM_JhymGg/fadecolorssample.gif?psid=1)
 
 ### RGB Values
 
