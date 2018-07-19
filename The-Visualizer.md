@@ -52,8 +52,8 @@ If that TriggerValue is then higher or lower than the specified ranges, the trig
 ### Configuring the spectrums
 
 There are two modifyable spectrums, one for Spectrum Beat/Wave and one for Wave Beat:
-![](https://xkrzwa.db.files.1drv.com/y4mSb9sulhJ8LdYfR_EZTWlmfqKZZwWDWM-IQUZULo1S1J8di020z-M-vRoD7UqXkEQztBUtE4r1HwbxPqYECKp2H1enOa_Ma_h-7I37FUQ9R3jDcvRpzkny454Ny0j6eMpc-HpsBoevc_hLjq6QPcAlde7qHRZ8sDedoJwaeYHi2Rz7eBM3lWMqqQoXq497GlmNTyaYGKCaPdPD69_2cnvBA/visualizerpart4.PNG?psid=1)
-![](https://xkrywa.db.files.1drv.com/y4mgYEf3nUpx1ebxsoLMwJRAW_zxjovbtma_zh9mjx7sS5W8NMG2nnc8RhRTk6TdOw_c0lCAi14E8o87J53d9q-GChqBilG7ky7acZFeiEv-kqKHx7heNeSbB3Z_K_tZa3ErifyDbcfz738TiGB0WB944vK7TkN1RhYnkeHEL4lMMdGmAcpqjnDkl99to64i9mjevcmVtVRxhxcfgRsrkFyoQ/visualizerpart5.PNG?psid=1)
+![](https://w9vmtg.db.files.1drv.com/y4mY-FOVzgh1CnOE5hUbMp21Ba1Edrdub3-IksqPEOlzadrkvKjR-Fh0-IbKcAxgA57OE2B54pcAUDHVCKAbqpASw3bDGwvw7EMPizA9hQ8yXAZV-DzfnW5Io35VnF7Lht6MydMZzvobjkFJ8TL6RYrlxQHlFpwwHMGTUnct-U6BVicMYSgR-LCkeuUJijj5ceg_W7oiyK9DKgA15T9_U3sEw/visualizerpart4gif.gif?psid=1)
+![](https://w9vltg.db.files.1drv.com/y4mdMtSZLjC1cSAEwNNQT9ZyX2fKEgfEeuawIaiyZwNs1Qz2gHDsJDwtQo0ba6aQT_ZFKA0ZdpCa_qiMk0LulndQaaRWqqNi341xM4L3XXQ7q_vSnreLKqC_SPLRoZcCnoo1xbA8yskxRi4AyLtY4kMcS0m30MX_34BY6Vk64tY3ZR2mRdO-pgx7ajEm0wDhuRRdhHJuhN9LTTBoqM5y8hgyQ/visualizerpart5gif.gif?psid=1)
 
 Here we will only go through how to use the inputs, how they influence the output, comes down in the bottom. However, each chart shows two series, Red, Green and Blue. These three lines have an input each, in these inputs, you can put in diffrent functions, on how you want to show these diffrent colors. It can understand functions that only include ()^*/+-. Any other inputs (such as Cos or Euters) will give an error. You can not only have one function her series, you can also use piecewice. The usage of this is as follows:
 
