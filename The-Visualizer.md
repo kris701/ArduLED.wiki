@@ -6,7 +6,7 @@ The visualizer is by far the most advanced part of this project. However that al
 
 The first thing to do to get the visualizer working, is selecting some basic settings:
 
-![](https://xur8wa.db.files.1drv.com/y4mqiNGp28e9U1O1lk2Ki-uokzZtBfAcIlPg2eT3e6UWSyyxu7XYPsGI4c38j6C26sRaBiQ2vY_0aDExd6wo_SL-AoXuXvwugeC9kjfvcf14MLP1s-LvFs95Rpzggqp_CpQh1X0yjT972K028UM48WesKNFpVh2p0fSxxirQ-zdwpccVOczgYIbnG0G5ZQkXmkRS29BW7J3TOTOHKlg6xsD1Q/visualizerpart1.PNG?psid=1)
+![](https://wtvqtg.db.files.1drv.com/y4mjAHujTux0gTZRSvUX5VoR305OYLvpohQdSHQ27VRQjf2iUHUtKHBVyQAwmdioVMReoqzISdF7CG8WU2aQQ5Ii0G-ZcmXSnI_GMpgGWStnBpTfxn2ffi9pEKmvrOuphsxQR37Fz6LKNdznD0KNPRm6z_28pRNercta_gC2nqIHHMsOEntVeu0ig07yEwd4Ssoaj15f9XQ4IejsWfD2_G6mw/visualizerpart1gif.gif?psid=1)
 
 The first combobox **Select Audio Source** is simply a collection of audio output devices in windows. Here you simply select a source. The next one, **Visualization type** is alle the diffrent types of visualization there is available. Currently there are 5 diffrent options:
 
