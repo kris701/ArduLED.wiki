@@ -23,7 +23,7 @@ Next up is the **Visual Samples** box, where you select how many samples of the 
 
 Then comes three trackbars, that define the settings sensitivity, smoothness and sample time:
 
-![](https://xur9wa.db.files.1drv.com/y4m-J-uHCS9Lk-KhKAXEh1sA4aKb6WjUWnPbvgjWOT1LG9W0M6zEjLEGH_blCC55Yv_HkeDHXpiukuRGaB16FQHkJQ6gHG9kWP0hMJPJfWBWL9NbZwsdgFT9qa319w2w1H9WarlKSz4t-XNMXoYDpnLw2vjBqtsjcY4BMW1k3eY-xw5-dJQmyvng68uiHKNFOxTonKXCziJGRiiSIHDPmLrww/visualizerpart2.PNG?psid=1)
+![](https://wtvvtg.db.files.1drv.com/y4mUNKGruTyQg2ZMUp_ni1nASGANlh8n5Vyu9K8WaHqa692TiV7olT_YWt9b0eTZRVsEEzkJLTWe4h-FqC4VMO-TGly_mTQCQ9pYilMHAGw-GBJnwoXbwZwJBAJSJWIRKm09c687mLOL8qu83wRmlg1lcAmwgJ2MCB3NZzDHgnclENuxtWdcQy6A2UpR__9CPzJBFWaf3XCAfcyt9Ng8mI0Lg/visualizerpart2gif.gif?psid=1)
 
 From the top, the **Sensitivity trackbar** defines a value to multiply the audio input samples with. As a default this setting is 3. The function for how the sensitivity works is as follows:
 
