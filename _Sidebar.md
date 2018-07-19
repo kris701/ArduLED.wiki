@@ -7,4 +7,4 @@
   - [The Visualizer](https://github.com/kris701/ArduLED/wiki/The-Visualizer)
   - [Individual LED Control](https://github.com/kris701/ArduLED/wiki/Individual-LED-Control)
   - [Instructions Mode](https://github.com/kris701/ArduLED/wiki/Instructions-Mode)
-  - [Configure Setup](https://github.com/kris701/ArduLED/wiki/First-Startup)
+  - [Configure Setup](https://github.com/kris701/ArduLED/wiki/Configure-Setup)
