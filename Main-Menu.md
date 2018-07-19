@@ -4,6 +4,8 @@ The main menu is the screen you will be meet with first when you press the **Ard
 
 ### Changing modes
 
+![](https://wtvktg.db.files.1drv.com/y4mIuPgn8tzdvH24aW7utXhLJMsyA3FSDoYrSuGqEG98fuDVyJIJABAk2-nwAx49oTl0Hprw8N2mpdCukAXGFK4DMhGA461i2KXdlp5s2PH36tRzbZa2BNw9f5ZdEOaQaSUDKDgz_WZYH15YH1MiuHlwyOlNS9ydY_qUJe49JYFjP-H5KmOql8JE3aoGe5PRMu9yV_YVnOYqlzjhA3zdsxMaw/changemodesample.gif?psid=1)
+
 First of as described in [the First Startup section](https://github.com/kris701/ArduLED/wiki/First-Startup) you need to connect to the Arduino that you are using. When you have connected, and send the setup, you are then allowed to change modes. This is done by pressing the **combobox right under the Mode label**, where a set of diffrent options are then given. You can then select one, and a menu for that mode will appear.
 
 ### Changing languages
