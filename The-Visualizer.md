@@ -36,7 +36,7 @@ The time between these samples is defined by the next trackbar, the **Sample Tim
 
 This is the part of the visualizer, where you decide wich values to include, and wich to exclude:
 
-![](https://xkr0wa.db.files.1drv.com/y4mMvvhYoFATFreJT3LM-YAfawmZxXk5mIVQKJ2OF9GjgWmkAVs6LfxSeEmYu9ZiLA0UFBE3Q7f1cmKXQQbdtzXb2zdywlKrsdMBPZ7uw1_LIauMvsnuMM_eQ30r6X7VJn26-3NzON4QbrMtrK27qJhUJiO1toAlew5qwEC1bDJJ_W_LbYO2diXPPL7smMzQDtEtggS29pyymP2PbJCR8Kj0w/visualizerpart3.PNG?psid=1)
+![](https://w9vntg.db.files.1drv.com/y4mUp5htYC5gC8dqpEgZXQ5cSFGScLDcCu9ibvKldDQgMU4SWk2R4WOXn3Pc4-TIaYwYD5qF4T69aYxDIzmBYsUvB-4KIS_gdGqz_cuNVS6EWOxDvy3CsUPf90YpFn1vXg9wmgiorpjLBLhhkijQUgMngG3HsLfy3FLxiI1uU94GCtQz0zWapWjSnm00UnplrXyGgAheAox82lefalR_QO6Yg/visualizerpart3gif.gif?psid=1)
 
 The graph shows what the current audio input values are. To the left of the graph, is the trigger level settings. Trigger level is there to tell at wich height in Y values the samples have to get, to be included in an output. This trigger value can be between 0 and 255. The **Trigger Level Trackbar** can be changed manually, or you can check the **Auto Trigger checkbox**, this will then automatically take control of the trigger level. Its maximum and minimum values can be set right next to the Trigger Level trackbar. Right under the Beat Zone graph, you can select what X values to include and exclude, by dragging the **From and To Trackbars**. These tell from what value on the graph, to what value of the graph to take from. In the bottom, theres to more boxes, these decide what values need to be exceded to change the auto trigger level. The value can be seen in the bottom right cornor. The function to determine the current trigger value is as following:
 
