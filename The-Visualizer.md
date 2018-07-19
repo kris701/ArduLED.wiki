@@ -126,11 +126,7 @@ Works on the same priciple as Beat, however it now uses a spectrum, defined from
      EndGreen = TotalGreen / GreenCount;
      EndBlue = TotalBlue / BlueCount;
 
-Where the EndRed, EndGreen and EndBlue values, are the once thats going to be displayed on all the LEDs. An example of this could be as follows:
-
-![](https://w9vqtg.db.files.1drv.com/y4mrbm2vm0fFtXvsWQw4MPRHWtf3g46jNKjMoAgkBEh8LA9NQI-n9G-CxpZQATafFpbZAcu0bYNM_9kzIHR2iWvuWAlhR_XhpHZuLQDQsLZK9Hnr0SYfURG1GTbnSDFPFQpkEHJV6wqF_4B7P8mGAENmCL0WmYxhwUv52pIx--daiol6NPz10OYVNvu9l1grVRv8W4h0yGOpgb6DfpEf8VAGQ/beatwave.PNG?psid=1)
-
-The green bar shows where on the chart we are. So at that point (marked with an orange line) you can see that the color red is at 255 in the top, while green is about 80 and blue is not there. That means that the color 255:80:0 is being send to the first LED in the series.
+Where the EndRed, EndGreen and EndBlue values, are the once thats going to be displayed on all the LEDs.
 
 **Spectrum Wave**
 
@@ -161,6 +157,12 @@ This one is probably one of the easiest en prettiest of the types. It works in t
        EndBlue = 255
      if (EndBlue < 0)
        EndBlue = 0
+
+An example of this could be as follows:
+
+![](https://w9vqtg.db.files.1drv.com/y4mrbm2vm0fFtXvsWQw4MPRHWtf3g46jNKjMoAgkBEh8LA9NQI-n9G-CxpZQATafFpbZAcu0bYNM_9kzIHR2iWvuWAlhR_XhpHZuLQDQsLZK9Hnr0SYfURG1GTbnSDFPFQpkEHJV6wqF_4B7P8mGAENmCL0WmYxhwUv52pIx--daiol6NPz10OYVNvu9l1grVRv8W4h0yGOpgb6DfpEf8VAGQ/beatwave.PNG?psid=1)
+
+The green bar shows where on the chart we are. So at that point (marked with an orange line) you can see that the color red is at 255 in the top, while green is about 80 and blue is not there. That means that the color 255:80:0 is being send to the first LED in the series.
 
 **Full Spectrum**
 
