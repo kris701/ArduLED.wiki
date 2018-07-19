@@ -4,7 +4,7 @@ The first thing you will see as you start ArduLED, is a loading screen like this
 
 When it fades away, after it have loaded the porgram, a little box will appear up in the right corner of your screen:
 
-![](https://v0qqzq.db.files.1drv.com/y4mH_KTqMmu0FvbJ1eUKEftea2B8vLH7wRf-BeE3m5HV8MlPsE62Pmdo3JEC-cON8uMm8LzzbUrhAAVWvpoRvC_F8fCXqwkP9AtyZQVLC7FEa9qomRNCiJFsQV8YYSTVQLI2p2O1PfXNiFz1wjviA1EaR7cBRiJ1KpbeJaJapP2S1n2wqVS9lC-7Rc4yvhxvgmEVZMzPXGYKA_-tIZmtlH2Sg/menupopupsample.PNG?psid=1)
+![](https://vtvktg.db.files.1drv.com/y4m3nYvS1mX0ScRl1w9pE-mZs3JHcf5HjRbwtSPdjrJffHYboQk0JfYf-_qicR3P9p0K2PeWv1eI-tMqlbbr_Kpc3mLlVyoSaE6HFy6kEE0WLiONab-OUIpUlEROPLPUXOB6vjQn84LtQZeeC3XNZMCIBzKjIDGyXEVfGAGM0Cai4SvBopmwFlTudXwpzB7ncivEtGTYvnS0hkkJr_Z5Q0R7w/menubuttonshow.gif?psid=1)
 
 This is the main menu button for the program. Press the button, and you are met with this screen:
 
