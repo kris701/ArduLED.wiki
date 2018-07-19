@@ -8,4 +8,6 @@ First of as described in [the First Startup section](https://github.com/kris701/
 
 ### Changing languages
 
+![](https://wtvltg.db.files.1drv.com/y4msRlq58-6-mhPJSMaVZ1jP8UwFBDd8eAkxA8KkffmQQR-YN7teiGd7kk-oext5KuyanU4u7YpuBIk7QgJjDImnrxuVPw4UUos9GfYIsFIaA3IBr3ExN7PSMF2QFl8z7jgXN5rMUCzMyeiQdQNNh0Bo3lKV_FsAlpWugrw5ulZSQPb_WacytkxAMR9yfw8Vw9UDXnJGfMknbtOmLsYuOJ4BA/languagesample.gif?psid=1)
+
 This program supports multiple languages, wich can be changed at runtime. Its done by the little **combobox down in the right cornor of the menu screen**. Here you can at any time change the language of the program.
