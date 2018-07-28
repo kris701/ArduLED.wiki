@@ -8,12 +8,13 @@ The first thing to do to get the visualizer working, is selecting some basic set
 
 ![](https://wtvqtg.db.files.1drv.com/y4mjAHujTux0gTZRSvUX5VoR305OYLvpohQdSHQ27VRQjf2iUHUtKHBVyQAwmdioVMReoqzISdF7CG8WU2aQQ5Ii0G-ZcmXSnI_GMpgGWStnBpTfxn2ffi9pEKmvrOuphsxQR37Fz6LKNdznD0KNPRm6z_28pRNercta_gC2nqIHHMsOEntVeu0ig07yEwd4Ssoaj15f9XQ4IejsWfD2_G6mw/visualizerpart1gif.gif?psid=1)
 
-The first combobox **Select Audio Source** is simply a collection of audio output devices in windows. Here you simply select a source. The next one, **Visualization type** is alle the diffrent types of visualization there is available. Currently there are 5 diffrent options:
+The first combobox **Select Audio Source** is simply a collection of audio output devices in windows. Here you simply select a source. The next one, **Visualization type** is alle the diffrent types of visualization there is available. Currently there are 6 diffrent options:
 
 - Beat
 - Spectrum Beat
 - Spectrum Wave
 - Beat Wave
+- "Beat Wave" Beat
 - Full Spectrum
 
 The inner functions of these will be explained further down.
@@ -82,12 +83,13 @@ With this you can make some fairly interesting functions, that display in its ow
 
 ### The diffrent Visualization Types
 
-As said earlier, there are five diffrent visualization types:
+As said earlier, there are six diffrent visualization types:
 
 - Beat
 - Spectrum Beat
 - Spectrum Wave
 - Beat Wave
+- "Beat Wave" Beat
 - Full Spectrum
 
 **Beat**
@@ -164,6 +166,10 @@ An example of this could be as follows:
 ![](https://w9vqtg.db.files.1drv.com/y4mrbm2vm0fFtXvsWQw4MPRHWtf3g46jNKjMoAgkBEh8LA9NQI-n9G-CxpZQATafFpbZAcu0bYNM_9kzIHR2iWvuWAlhR_XhpHZuLQDQsLZK9Hnr0SYfURG1GTbnSDFPFQpkEHJV6wqF_4B7P8mGAENmCL0WmYxhwUv52pIx--daiol6NPz10OYVNvu9l1grVRv8W4h0yGOpgb6DfpEf8VAGQ/beatwave.PNG?psid=1)
 
 The green bar shows where on the chart we are. So at that point (marked with an orange line) you can see that the color red is at 255 in the top, while green is about 80 and blue is not there. That means that the color 255:80:0 is being send to the first LED in the series.
+
+**"Beat Wave" Beat**
+
+"Beat wave" Beat uses the same values as Beat Wave, however it displays it in a Beat style. So that all the LEDs show the color chossen in the Beat Wave Settings panel.
 
 **Full Spectrum**
 
