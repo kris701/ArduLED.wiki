@@ -1,6 +1,6 @@
 Ambilight is a feature of ArduLED, that allows you to have a strip of LEDs behind your monitor, that mimics the outer colors of you screen.
 
-![](https://1qpzbg.db.files.1drv.com/y4pP148X2MbIneFDYJQj263dKhKTjtqh8Hnydj6FKHTO7emPiS6Pr6Yzr9LyzpTZbWF_jG-yE152yrm_1Ux5-8QcP2XlSqlpLwvWeRwcCXWKrddnMFUJl3eVO2I6nJY-GdvkDRtYAMaMVX7Kak-fztdcL71hnmS-LN5oG_ozZ2Wi60cjWWQu8OxJgX3N2dE9Xl7Pzj8aNk8BqOSFRe2R28zrw/ambilightshow.gif)
+![](https://1qpzbg.db.files.1drv.com/y4mSAAeDtVQXCKK2dqQyodIaJZ-ZjVRIbiAvZszo1RAf4Lv5S4d2ZqcxiAIMVmU9K0GGSvyFjCYAYm44kPeruAtassX4xPoAF5h18wcriA1yF6aRYWpiFz5lDtZXXLiFeho2i2ZVujKdf9SrfKxgBSBNZZL6X9QwaUuKoCLVw-b3Nkq5QVgJkDWYQhUOt_TRyhb95SnECItQvP9oe93TJ13Ew?width=600&height=598&cropmode=none)
 
 ## Basic settings
 
