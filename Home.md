@@ -18,12 +18,12 @@ The biggest part of this program is its visualizer, it is capable of many diffre
 
 Fade from colors to colors! Choose between red, green and blue values, as well as the delay between fade steps and the factor to fade with.
 
-![](https://weqszq.db.files.1drv.com/y4mkxyBXl3dfm9-ogCm1nxgNSG9VJBuX2ZFJH7szzymf12Q6UdbYNej6tUdr9ROZOAHyYyY0RFOXh67fo9NX9hHD_xlofs6wbyf6tVGZiYqQzlEBPyRnbbTfSBl0xF1zQH8EO8myQ6ZXqdIjA-pYywKZ8hzGUpF3YbvnWKss2ArTR0XbvMHFRfQiQsQb4QFS3FFYbhSH94q7GZItIedcloJ6A/fadecolorssample_reduced.gif?psid=1)
+![](https://1koakg.db.files.1drv.com/y4pSFwNwQNODJwn5EhAnOAjnZpgSOAUfrnIxYsd-ifYh-09qNEB7Kss_Ahb3URz42U7qXfx9rs0142WEUkzflmXj8zA2yUQOZ5bVC2SgR2CzD9kQxf28uR-tArq1e6P4ZRZcsqrV9QJ6xnqvP4Pnyx0QdBlIJj4Qlfq75Ie941lDOydNlUkfnzMi_Eis3c1_S2UlCd6dYDY-KvFsSxevSqkVw/fadecolorssample_reduced_optim.gif?psid=1)
 
 ### Make Instructions!
 
 Setup instructions that the LEDs should run! Fade between colors, and make a fantastic light show.
 
-![](https://weqrzq.db.files.1drv.com/y4m4E1vf5Hh0tj4X1IK17uX32kFqrewuxJFfSg1H1dOBgks_xynSVdpOW90bIYaAH9Ktam87Byv745DDsRCgME5gpPb5nVxRQOkrt_av2wG9tpkDMwxtqaZVyN7AGHcMr2rcWoeiNvXs4VkXu7QyCuNSNL7Ks1g3mhK645-HRNGB5B1zJZUQPEGGMEGRrvPvmb8CCjaSUf-P2VDD9zfl99f7A/instructionsmodesample_reduced.gif?psid=1)
+![](https://1krqkq.db.files.1drv.com/y4pZZSswQiFDJLrncHN8AgeMaValeXfrBkTRNu1AM8EVAI1JQZrrXiVb9vltQXtkufj8bkXaTsetRmAIi_ZGHzPqAJjb3INwpfI_kMX9Anp-EyLd2nPoIDGosfkbeQualw6JYv3ddaJaqqiAkDMtJLtWX-mBuvxa5QyZXvmquY5gV76mlJcEzpMrjqntvnMRwKGfm6t6m18N-ZT8x7xJJIxGQ/instructionsmodesample_reduced_optimized.gif?psid=1)
 
 Have fun! & i you liked it, feel free to support us via patreon: https://www.patreon.com/ArduLed 
