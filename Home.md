@@ -23,6 +23,6 @@ The biggest part of this program is its visualizer, it is capable of many diffre
 
 ### Ambiight is also a feature!
 
-![](https://06r9kq.db.files.1drv.com/y4m7e1Vr3DQWaKQRo-0rZMTWaGRGAgn91RLK29bsk77Csca263Q_r38fdhBALfc52FhRafKKDAGlZ8ba4W4iDmrzHlO1uusT5kkjv7qiAnO_8hxekq_NoKKKjiDpwcY2ukuKpvv-NyKOO1TfYenOGZ_qSsjMsf1BUGbK_Z8GfeeWjlo3DHUdMQAwEa8ZQHg7zkF-pz_Yslpcy0OguzdK0_3Yw?width=600&height=338&cropmode=none)
+![](https://06r9kq.db.files.1drv.com/y4pBKku9F6i-iGgX4mikb7KUu5Vg8je6wYQMcg57V8V5ALBV2xPWUn2XeL5XlmcfHf04HwAe_5amamYxwj60YYLEESPD05tgH5D1E_LIDBaNnJq9hCwrE2jMikYmtMeRvFvNxadiZN6YHN2_I8aeaqP9_C4RzOl_uSCDJqRcsWOBuPhvQ4AfPEaGjPj-bypReVHmECHxZOKFXcCm54f5_egiQ/frontpage1optim.gif?psid=1)
 
 Have fun! & i you liked it, feel free to support us via patreon: https://www.patreon.com/ArduLed 
