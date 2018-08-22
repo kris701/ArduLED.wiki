@@ -21,4 +21,8 @@ The biggest part of this program is its visualizer, it is capable of many diffre
 ![](https://weqxzq.db.files.1drv.com/y4mIMW7FbvvQmQOrdr35NqbjRjrbBjrJy9uKbR-1BrpO0H5zyLAhmVwXm6T2sIzS2ngZUuL6RKiA5OChmIhhxAvN8AHuft0IjHNULl00qM0b9NdHwnlcTY24906QID64c5jXRBrAVuX_dkArkIJ8aeb72JWEdT4hTP30uCBfrz_7kSpi5osTR7OHYz7fFbQG5XrCvtz2eRCA3tx-lbRJgBo7g/visualizersample_reduced.gif?psid=1)
 ![](https://weqyzq.db.files.1drv.com/y4mAJ0HqxbbtKoWdMrPsP6aNiz_emPJCqeuj8Jo9p_7vWQ1kX_Cx9XVevXyF2FI7BVdoDVNQzZug_RFoneCibbg9fLwujXAqjo_BwlXlIUj5A6a47m_ozdK0kJjJ8QTcZobk4tPwa3OJ5cF4SfxJ3vq_qU9kF-otzdgZQLoD7CzK5YJflLw9hsVSJcZDeFpImVKH8m_oU_6NH8INYYF8lftMQ/ledwavesample_reduced.gif?psid=1)
 
+### Ambiight is also a feature!
+
+![](https://06r9kq.db.files.1drv.com/y4m7e1Vr3DQWaKQRo-0rZMTWaGRGAgn91RLK29bsk77Csca263Q_r38fdhBALfc52FhRafKKDAGlZ8ba4W4iDmrzHlO1uusT5kkjv7qiAnO_8hxekq_NoKKKjiDpwcY2ukuKpvv-NyKOO1TfYenOGZ_qSsjMsf1BUGbK_Z8GfeeWjlo3DHUdMQAwEa8ZQHg7zkF-pz_Yslpcy0OguzdK0_3Yw?width=600&height=338&cropmode=none)
+
 Have fun! & i you liked it, feel free to support us via patreon: https://www.patreon.com/ArduLed 
