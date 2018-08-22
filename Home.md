@@ -23,7 +23,7 @@ The biggest part of this program is its visualizer, it is capable of many diffre
 
 ### Ambiight is also a feature!
 
-![](https://06oekg.db.files.1drv.com/y4po2U-BKFL1WKPCw7z9CIhRYqYwbc7m2HLukgdEN-qr_j17-jlaepJPdMlZkIGyri8urC9HNLLG8N-7hnTEwmEmDWimj7Py-idd9u-oFVmhdllJRMQuvqBqt3RMBRu7XCqfEBRQZLI5tm4tTbeFQ3SC8bfNALj_KlWmQMMkzGQCHi7cnOQ5Y8Uwi5G5tG3x6gCX0DR3kGpdrCYa48nYxTxMQ/frontpage1optim.gif?psid=1)
-![](https://06odkg.db.files.1drv.com/y4pLmBJKRiK4AX0XvhhxB8rFhs6UX2D2yqXBXVzAuPulSYRFAJCPErCcwI_mn-mfQV_suoZepoqBdbNkDjweSf8cVXaTgvCxMttUGVIjnfzCtLlm7ckD_ZtyrIbwf4PcuwJj52CkXznGmdeRvuW-MHBKGPMw1jYR-Lr6D9sl0Gf6SE6dhYBbnv1ykqq8gJXtBqoKOrImcFw3uUGV7_xHA3nqQ/frontpage2optim.gif?psid=1)
+![](https://1kr7kq.db.files.1drv.com/y4pKjEjwv7D43YUczbYLhQpGzUeyOic0uRWYnlxZlOksdMRgVQNIdIuRAsg4Wl-WM8WpiyvYSEdMvrQHk8qH-pnB2lYmhWAbbAq_Z2wm3zOEk7As65G5JfPTf-EkFPnlVPeSSJKr15tkkvI94YFgG7OTId7sf0bnV22h-1oSAl-_00miclinStP8V21poSrt8M3ZxBwcbs9u4HB-Y8-pvzdFA/frontpage1optim3.gif?psid=1)
+![](https://1kr5kq.db.files.1drv.com/y4pG8SSnQTjNxHGDLLpWf84Ji8pcLeM7ueo9XmJkVjH4LMn_FZ6BkWyww0-H_GiIVxQIdAL1rUWMd0Znw-i1-Ur9h63CBHy7P-LPoUvdtUJKQUw3vLh8KaBdvWYLGGGXVEh7uQKNglR8eCQAUgHkDUuiVuhGUPTKEDwz56DsxZaEffFBh5r8-NkYmU2JB53rWHN7ZZkrd1Y5rgniQf3XTtEjQ/frontpage2optim3.gif?psid=1)
 
 Have fun! & i you liked it, feel free to support us via patreon: https://www.patreon.com/ArduLed 
