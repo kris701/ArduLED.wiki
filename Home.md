@@ -6,7 +6,9 @@ Lets start with a little showof of what this can do:
 
 The biggest part of this program is its visualizer, it is capable of many diffrent modes, where this one is Wave Beat:
 
-![](https:\\1krpkq.db.files.1drv.com/y4pqpwsnok-jyKJv9R6bvwUVkB9v6-OpsfTqgFfP3MGoiLOSp3nm8xguC1Gub_vcGdovQw7bjMJOAEDJQ_3qWnQV09DV56XZcSquQJRYD7PWEx6d6pKiRiH4nUydIn6TrRUTYYl3Rfd928-aJO9fzAefKj-vh7sV3T0gR5fTQdQlGuIz7l7bXhbOM_5wM55mPffhOyEvYmyH5isF181PbeRGA/ledwavesample_reduced_optim.gif?psid=1)
+![](https://1krpkq.db.files.1drv.com/y4pqpwsnok-jyKJv9R6bvwUVkB9v6-OpsfTqgFfP3MGoiLOSp3nm8xguC1Gub_vcGdovQw7bjMJOAEDJQ_3qWnQV09DV56XZcSquQJRYD7PWEx6d6pKiRiH4nUydIn6TrRUTYYl3Rfd928-aJO9fzAefKj-vh7sV3T0gR5fTQdQlGuIz7l7bXhbOM_5wM55mPffhOyEvYmyH5isF181PbeRGA/ledwavesample_reduced_optim.gif)
+
+![](https://1krpkq.db.files.1drv.com/y4pqpwsnok-jyKJv9R6bvwUVkB9v6-OpsfTqgFfP3MGoiLOSp3nm8xguC1Gub_vcGdovQw7bjMJOAEDJQ_3qWnQV09DV56XZcSquQJRYD7PWEx6d6pKiRiH4nUydIn6TrRUTYYl3Rfd928-aJO9fzAefKj-vh7sV3T0gR5fTQdQlGuIz7l7bXhbOM_5wM55mPffhOyEvYmyH5isF181PbeRGA/ledwavesample_reduced_optim.gif?psid=1)
 ![](https://1kr9kq.db.files.1drv.com/y4pmovdtQnK3phjSbbJV_RJeI4UuD1JPfTWZ7Xh67Ob84mlqZGIQtRtuHZVGRKs-4zV3kw0Ic32MXTFuMgQTSvB6HCnn7ZKG80Ay-1n1-Wuhi64i8seUY8LXnrA1G7bk2ADazSGLdMnSZ6tKnl6gagKDUK_xblW6x7LKOptqT1l5mXYQqxex41JZyxvNX99RMTL0VOVPQ5bp_JifPFiu1p2IQ/visualizersample_reduced_optim.gif?psid=1)
 
 ### Ambilight is also a feature!
