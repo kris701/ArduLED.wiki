@@ -2,7 +2,7 @@
 
 The requirements for this program is very simple.
 
- - An Arduino (Almost any Arduino can work (All that supports Adafruits NeoPixel library))
+ - An Arduino (Almost any Arduino can work (All that supports Adafruits NeoPixel library), take a look at the known supported Arduinos in the bottom of this page)
  - [Adafruits NeoPixel library](https://learn.adafruit.com/adafruit-neopixel-uberguide/arduino-library-installation)
  - NeoPixels (Or any of the pixel types supported by Adafruits NeoPixel library)
  - An external power supply for the LEDs
