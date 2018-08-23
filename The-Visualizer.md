@@ -178,3 +178,8 @@ This last visualization type is kinda special. It requires a special kind of set
 ![](https://w9vrtg.db.files.1drv.com/y4mtIX9bUAo6C3A48A4fmHUCDMspda3VvV12z6fu3aTeWO69kVz1bdLUB70ZA3usOU_1SL9YRagxOoh4fUNA4mKr8omGiKP0cgZ1rK2rtkGoM3EukQ-ZVSP2QjYUtDjMDoKyXw57FPFaJiuUa6BZOrmkU5ft3l5kAxgUdI2saewvVb1ufbzZrTwlESS6uEm8Krz0efB7pVyN0KfxMGX2RgYrw/visualizerpart6gif.gif?psid=1)
 
 The strip is then split into sectrions, that describe a section of the Beat Zone. It would be a good idear not to have the visualizastion samples to 128, since that would be a LOT of sections. These sections then display what the Beat Zone shows. It would work best, if you have a lot of strips thats form a pattern resembling a spectrum. Be carefull with how many visualization samples you have, since it can easily crash the Arduino, if set too high.
+
+This would require a special kind of setup, that could look something like this:
+![](https://0qpgtq.db.files.1drv.com/y4mDdHycpSF7l1fD4lRllV5AgJa49ly2tqAfyTo_RmqJLUepP-Y8dWRsEbE8eCLzm4rCpxveS_L_0QW4GYBbqup8tIXTrA4SJhzJX7CY2cTHYU9u8LJGntNBxa-IvQZwZC35LGnlTKU2jkwXmNRupI33-07kbiXtcHswviYRJzeeltPxPAB6OIE2Yjk8VYXfeFrBi08_8lOA9xsVPPVP5Vp1Q/fullspectrumsetupsample.png?psid=1?width=690&height=655&cropmode=none)
+
+Where the spectrum then would be displayed on.
