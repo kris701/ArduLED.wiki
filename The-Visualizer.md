@@ -94,9 +94,9 @@ As said earlier, there are six diffrent visualization types:
 
 **Beat**
 
-![Error Loading Image](https://odbpbq.db.files.1drv.com/y4mF9jvfBE0WbWFk2xLsbgUepWqh88lexMwSFXAl2dD40lQ8zaZFF8MLmgUoH9bGn2tkrqQAyjHVz5w3fFFN2kHUd84wqgdRSgNia8qYrCD9_iKmhKzm2dAzDv_2O3yJIRtZWrkH6hz4MA7AQm3u0xroiVI7_QXb34sPYdf0hoF1xW2M5JdZZ9RoIMxtZ2p0zb0PL8azIhjdk2HHOjIRVotuQ/beat1.gif?width=600&height=338&cropmode=none)
+![Error Loading Image](https://pdbibq.db.files.1drv.com/y4m8B3QP3QSx9FoVFlii9g1eeEutuE_6ga_npCV8IdIz8bhM79pAh8vS9Zw_sl47SCFsHGj69_YCnBe7Ai_vXGkVvBJqEF4nk4flQwPukxnVTkPMGW43iJrxwotcolrnk3Tay2A_SPE06SvFcRq50IQWiOqDHQsmSit1JW8ThmkSPreGz9voqAvKkG4phbqdE_0oUkd8ufEjVrdNmooPgEapg/beat1_optim.gif?psid=1)
 
-![Error Loading Image](https://odbqbq.db.files.1drv.com/y4mOCfHdoUTO9oTvyiS11NIcTVp6M6u0DaYr9pGv9GNQvvrvIi15ta8WwtqfXTZGZ2G0dHy4CBHmUu2rTEO45IQ_l5-nglFh2_-JZyCYKFSyIrp0TjGhJGvDlGQ8Mx3m0cCIV1znHF72YsGik-LR5GU2IhcC2h7h6TfaVXzfEIwX-QBj9KmqjQ8dGmt7_bc7DukyRHe8ZpSJhLQCWBmkMTmsw?width=600&height=338&cropmode=none)
+![Error Loading Image](https://pdbpbq.db.files.1drv.com/y4mHcRSnU3R-DSMMBA0wC0GBDudCaDZOiQFWAQmEqjqsga_w56q691ykDC7uIR5igaj5UYOh13WlxP9Le4p3Ewk4BE5SNFul5ukdwanTyIfJjwMmnrVAatK8NKHoOVzwin3lOqRwoJEEzSRS_3qJYTQVy3bzhMwiyBTrXVPlJH1cWSvL_tLJ9FB7SE0l1OHWmLlU6hGUi7_fzmW4FS56Gsy0A/beat2_optim.gif?psid=1)
 
 Beat is a the first type. What this does, is taking the previous color value, example from Fade Colors, and light it up, with a procentage of the beat. With that, all the LEDs will have the same color. The function for this, is as follows:
 
@@ -111,7 +111,7 @@ Where the Arduino then takes that value, and times it with the LEDs current colo
 
 **Spectrum Beat**
 
-![Error Loading Image](https://otbibq.db.files.1drv.com/y4mBm0R8g_AFjWrGym_Tb1YvWInCfy76uC-Do7qzgu4BT9-UftZ-lR9chRySQ5rq_6XXpmkLdFery4L8ZdYnCQnwlrtX1WKKcnFnZ_EE0pCK5_f5pFeL5wc5ppqrdevgQJKrj4dEV4SkLtUEkgnINRbvMMjipDqC_Cj-OjIjXfp7BwjQ3M7pIUfIn9J7doFHwUyCzFpEc2uXoUaqWO39JWTQA?width=600&height=338&cropmode=none)
+![Error Loading Image](https://pdbgbq.db.files.1drv.com/y4maxKYqo6eB0T0qaPHKonxQ8THJ9oJK2_tZBMtbCvpATVHuEdPwsj1cfkVlF1uloGPRY5q8T6vOKrRj4F2lcvFBgmMGN-aQGLIOwxRNTYFlYuSVJDfB1C-klCajU73lasI222SDC4Cpyk549-lrOp2lWKdYqN7bDNGZALcyJVlTc7DkNuunKwxtd947-GfnMbWQr1jSiwDR-Cl5QYalb-UYw/spectrumbeat1_optim.gif?psid=1)
 
 Works on the same priciple as Beat, however it now uses a spectrum, defined from before. This type takes the value from each point in the Beat Zone chart, and the procentage of the maximum, is then multiplied with the RGB value in the Spectrum Beat chart. All the values from each point is then added together, and devided by the amount. This can be described as:
 
@@ -139,13 +139,13 @@ Where the EndRed, EndGreen and EndBlue values, are the once thats going to be di
 
 **Spectrum Wave**
 
-![Error Loading Image](https://otbhbq.db.files.1drv.com/y4mM9mMZ62nwPxldmKBePyrICs_AIw1F3tLg8b3WfVuP3OeKH33xSecwfg7UxhcXvAppfLH2onaQk8_AHGQFkAH6nsf34X7lkS77bXx4nGNtgCmnxHWFTlfYCrn6hxx89iH1xh8yAIy9Sg4Vt6hKAusYv-Prn0d6msyVjGAW6SXCVo0-O4BQaxyQVrsXiX7bOvDi6sCA-hTr2GlYxeOaGUA1g?width=600&height=338&cropmode=none)
+![Error Loading Image](https://pdbfbq.db.files.1drv.com/y4mZwi_cIuCkGnU4KZYN21KlOsK-ucCnLgoeL3KoqRt4dwXz74NLzjKPOti9Af2kgjLWYGcIxoLg0UlKNAx7CCvvEl9FHhgrCIGuOIgOyG-hk-xohBMEX4WBl4TviiFbQyMDgoNfDd-9KmcSP4f_Rh0NEbcVnPKYbVE205rYa8GV_7KUWIDicopd-qQ6mo35gqJtb2miRoqyQMPnUcDAvA8Fg/spectrumwave1_optim.gif?psid=1)
 
 This uses the same spectrum as the Spectrum Beat, however it displays in a wave. Meaning that the series you gave the LEDs in the start, is now used here. What it does is color the first pixel in the series, with the color given from the computer. At the same time, all the LED's color shift a spot, so all the colors move one pixel. This then gives an impression of a wave, hence the name. This mode, as well as the previous Spectrum mode, allows for very specialized functions, that fit a special song.
 
 **Beat Wave**
 
-![Error Loading Image](https://otbgbq.db.files.1drv.com/y4mMTP_uHVRWrxyidNsy4nPrHO6mTDJNLieRBcF01Gn65ImSdCtdVK4pX9S62RrlbVy4999c38XujioZPeHtJQ9D_WV5LF3HJg6LISG7yaFbxn6vFpIzVGyuIsR1b3Ob_Eo8b9H-l1SGyMvIMZy3TFJpQREejjnfo1vbiXnRfMZhEBGfwsLY5478HNgKIwPTW6V7uHnp7X90hzm8-EX3--I_Q?width=600&height=338&cropmode=none)
+![Error Loading Image](https://ptbibq.db.files.1drv.com/y4mTbcXtlnHtad9OKHPcUx0c8fHtWBCnY2NIP62Rs2SDg9Wxuu4GxPrmbLbjI_VeN2msFz5Oh1cQaOgDi0Ni_Vqv2GqA5RQ2m2tqByJS0mBJeon9ZZCjWYzSQHzMvvYMHgfOShh1ed-Kc2H1bS_HMCuwyKKVzfCdSVXu60oU_oF4yxmshF9b7w6nwtN82C6AO7IioZKeUJRb1BJwWlJZajAhA/beatwave1_optim.gif?psid=1)
 
 This one is probably one of the easiest en prettiest of the types. It works in the same way as Spectum Wave, however it is not dependent to give a color, at at certain point. Instead it takes how many total hits there are, and returns the value from the Beat Wave chart. That means that it works almost the same as the Spectrum once, however the function is a bit simpler:
 
@@ -179,13 +179,13 @@ The green bar shows where on the chart we are. So at that point (marked with an 
 
 **"Beat Wave" Beat**
 
-![Error Loading Image](https://otbfbq.db.files.1drv.com/y4mfPhIcxkBy-TScGcpJoH2-53vNr1pDU5QYLC5PqG6IVwqzj24oresOqokf3L02QyVW3ppjzCfzYTAkmvxW9bSaf2nKxwsdm57sckIcTpCt3DVvcWXJZm-P6cqZPBhjVeehDTb4uXB8AIX8R2kjg_0mpRCPMa3KbHi8AztX7A-AmKOpTg7O0sqrQPNqloZbWLn4hP_3Hx9lDEODP7c-sD4ag?width=600&height=338&cropmode=none)
+![Error Loading Image](https://ptbhbq.db.files.1drv.com/y4mn7RSwHL1MCRDMddhgMNmEfCdhPEfr7BQ5UtpzHbkNUXXBCDpdfxONl_w0wHiKlKbLGF8Euyap4Dgg_JTyzQBPkLnpNUpTCw2k81WUyWS6jTWvvH6o4qxhTIKYFnWz37yjNfuC9N8xwFYcFo3psfZklpiShwhzS8bJpd6AeAFDHIGkTLprupep5i8L6_Z0cVFlJ1GgESaPGDTPDORkucBWg/beatwavebeat1_optim.gif?psid=1)
 
 "Beat wave" Beat uses the same values as Beat Wave, however it displays it in a Beat style. So that all the LEDs show the color chossen in the Beat Wave Settings panel.
 
 **Full Spectrum**
 
-![Error Loading Image](https://otbmbq.db.files.1drv.com/y4mBLLiqHECC_9MTuWvR3whkl0nMpBujdT-hIRa4fs2fyW-hmuKMv3WA30TOq_PSFgLd5IWtjHkDv2-DwH43B6QQoor3gYxn01m42ioGuYRootXDQYNUNPgzy1zSSyhTZlwA4oKPtAVTRtRUVlarCMvTujjM7mK7hncmU14jMWdamJP_c9i8gcG2zsI_BGOxbidtsNkC8h_I-v1JQuQ72BySA?width=600&height=338&cropmode=none)
+![Error Loading Image](https://ptbgbq.db.files.1drv.com/y4m4J9QMBu9c83BNXCHSa-RqnM9iwZ0WyFDZsZBhtLWUROujeNxICmdfQnAhZWcaoTC_yTc0gBWIodyAxU9n7PWM7YVLI1g8ocxzV3zg9fVo8dVANwmTrfGm7NduKASVUfjOVy23fspTV_80DDDWtHPu_hJHPCiMxpi5CQfMLanCVmlRkVXQ2UXB6ZA1Pcqql1SDdwFIirSmmOoxIO7n4_oNw/fullspectrum1_optim.gif?psid=1)
 
 This last visualization type is kinda special. It requires a special kind of setup do look good. What this does is split the series up, in sections thats as long as defined here:
 
