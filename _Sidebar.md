@@ -8,4 +8,5 @@
   - [Individual LED Control](https://github.com/kris701/ArduLED/wiki/Individual-LED-Control)
   - [Instructions Mode](https://github.com/kris701/ArduLED/wiki/Instructions-Mode)
   - [Ambilight Mode](https://github.com/kris701/ArduLED/wiki/Ambilight-Mode)
+  - [Server API](https://github.com/kris701/ArduLED/wiki/Server-API)
   - [Configure Setup](https://github.com/kris701/ArduLED/wiki/Configure-Setup)
