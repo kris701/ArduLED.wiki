@@ -11,5 +11,5 @@
   - [Server API](https://github.com/kris701/ArduLED/wiki/Server-API)
   - [Configure Setup](https://github.com/kris701/ArduLED/wiki/Configure-Setup)
 - [**Version History**](https://github.com/kris701/ArduLED/wiki/Version-History)
-- **Limit testing on Sections**
+- **Performance**
   - [Visualizer](https://github.com/kris701/ArduLED/wiki/Limit-testing-on-Visualizer)
