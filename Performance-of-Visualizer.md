@@ -106,3 +106,21 @@ at the start, and at the end:
 0,16 RPS pr LED at best, and -0.08 RPS pr LED at worst
 
 The reason for why some of the values are prositive is that theres really not much diffrence from the values in the first place.
+
+### Full Spectrum
+
+The full spectrum mode is also diffrent in that the data size to transer does not change that much, so there is only a little diffrence from the best to the worst:
+
+![Error Loading Image](https://oza3yw.db.files.1drv.com/y4m9sfGYX6xIX7EnG4FoLIbHslbsb7cg7gO3XkvQ7a1EoexKXsq6OpWqtffQT72nrHH_NWs5i3Xhr3b9tKCflxTtvsAMaCH487RytHWHubPATKxUifFIrAanqaQPJ0cS8LNjjL0j8e26Lp7t2r11TKEXaPws-5ozYVaz9Ic7RjCpIOkrpe_jyapz1_l7Fb2rJ6sN5M3rliIn5o0Bc01mB71fg?width=826&height=490&cropmode=none)
+
+And with follow lines for best and worst in each end:
+
+![Error Loading Image](https://oza2yw.db.files.1drv.com/y4myU6UO7PJYDMzO4k9ByIhYb9Vdu69IP-GhVLufFnYGmwlwcAtAyhv8WkzlRTtyFTP_7yUQjz4-Sf0YI0OM2XbPxlEkPbMyA_SPGPXms0yGk3Ka_tQJSwD_MIw9PluAasENP2I_hkJ_5RAYKkGNs2noP5f1mx1uFwZ0B72BiBTFizVAZiqVWj-Oq_mIxfGJBoL3DNC0hVSpgp_kO5CifeLFQ?width=838&height=529&cropmode=none)
+
+Where we can see the RPS drop pr LED:
+
+0 RPS pr LED at best, and -1,38 RPS pr LED at worst
+
+With the first section, and with the last section:
+
+-0,18 RPS pr LED at best, and -0,12 RPS pr LED at worst
