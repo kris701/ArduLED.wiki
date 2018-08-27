@@ -71,15 +71,19 @@ So we see the RPS stabelize towards the end.
 
 This one is much like Spectrum Wave, since they use the same functions, its RPS over LED graph looks like this:
 
-![Error Loading Image](https://nza7yw.db.files.1drv.com/y4mY7UAbAmcusfQgvwqC3-Mq9C2zY4sufIlvYPb3uiFW4VXTpjMtSdt_fPz18GN5_3-t0PH9gpFoxGazz5YZvi4gxrjSsiMHMgAWDvHlI4Yt5pFD4tt2t-77QnlpITxOoWr8YLOdNWYzRQzfTbyMkS8T46bTXS8ockq_IR0EEfdnABjefLmHNO1RyZiaLftMsKPB1yXcQq0WfkON_DG3_PmnA?width=567&height=426&cropmode=none)
+![Error Loading Image](https://nza7yw.db.files.1drv.com/y4mqF-T2DUt_ZRTO-3j0K5RbMgGlTp-Q3HJrQBrI5IfqhrEBpg02yLUB4V4ckm5bgeYTFIAGOsXed-hcz3cjj3q_rqFI_EqrdgTDoX_IbDId8DKCE9lrt9F_z-3-wpLQNUbW8xMkiIr3LidV8nS6_ohKnhDyF3y-Lh8RbBNHySY_lNL6lsa_f2jhqLmNnfRj9gLfizAIehqUrFf5QcpLw9CyA?width=672&height=510&cropmode=none)
+
+And with follow lines for best and worst in each end:
+
+![Error Loading Image](https://oda1yw.db.files.1drv.com/y4mYEE7Ujml70ga2eWiezQVRye6pUjIRns5UnSKi-rKuXcigiU_Cuz2TEbk8M56WwWQDgsodPPXpi-dCvuvY1NFBso7zlBEhlP1bc4kj58laHX46pnoR0PGxYN9zFBfElHsu_4rUCwho4NS8iZBKNO7-R5MHKdRRl8aBo3DmszheIUbiKc02H0lW6Y0eiNl4UpxxO2koAJtb1i4di9u_7WPCQ?width=702&height=550&cropmode=none)
 
 Here we see a large drop in RPS / LED in the start, however it stableizes at the end, wich gives us a RPS/LED at:
 
--1.07 RPS pr LED
+-0.87 RPS pr LED at best, and -1.53 RPS pr LED at worst
 
 in the start and at the end:
 
--0.12 RPS pr LED
+-0.06 RPS pr LED at best, -0.02 RPS pr LED at worst
 
 As said this is much like the previous Wave style, so not much to say here.
 
@@ -87,4 +91,18 @@ As said this is much like the previous Wave style, so not much to say here.
 
 This one is much like the Spectrum Beat, however its using the Wave Beat values instead, the RPS/LED graph looks as follows:
 
+![Error Loading Image](https://ozayyw.db.files.1drv.com/y4mrSHdgsJdN4owx1FOZWkKbQH97EYVUPDq5HuIcuBA8l1sVVW5QS9SXMu5eRHNWCuoHxm9r9B0gTcC3kXnnUnwZKg3xqTGt108I_YTO9hcLQLF5MpeO7ubciqRUl7xXeMpUg8bZdXfTT2PZ6ydIQZG4R22V22quwofj9seDecdBVtAPJShli4dqoA4vxaAvEC21NhAqwTIiDblzS7vC8LCvA?width=517&height=419&cropmode=none)
 
+And with follow lines for best and worst in each end:
+
+![Error Loading Image](https://ozaxyw.db.files.1drv.com/y4mMIGzSOPXrUrL8y7sAtzfK5EcKun36vWVM8_65a5GLmGEWPTqTL3me4y_LpNgsw7YQAP4UPPLOniQD_K983WK6-OljPMJv2YJOjrbCUoBbLzIpGtXNniN_cNtxyytR6xOPERaWtzY7nR4PjtsvYCSsdZ_nGQ2cT5jNE0cZZ5G65IurCHYxXwDXbwn0etBNXD2OOnuvQZLr7URuTSIxJcNjA?width=527&height=420&cropmode=none)
+
+Where we see somewhat the same as with Spectrum Beat, the RPS drop pr LED is as follows:
+
+0.03 RPS pr LED at best, and -0,13 RPS pr LED at worst
+
+at the start, and at the end:
+
+0,16 RPS pr LED at best, and -0.08 RPS pr LED at worst
+
+The reason for why some of the values are prositive is that theres really not much diffrence from the values in the first place.
