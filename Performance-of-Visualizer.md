@@ -43,25 +43,29 @@ This time it is diffrent, there is no significant drop between pins, and the RPS
 
 while at the end we have:
 
--0 RPS pr LED at best, and 0,08 RPS pr LED at worst
+-0 RPS pr LED at best, and -0,08 RPS pr LED at worst
 
 In conclusion, the spectrum beat mode scales very nicely.
 
 ### Spectrum Wave
 
-The Spectrum Wave RPS drop is much like the first one:
+The spectrum wave mode is not like the two before, since now there is a lot more actions the Arduino have to take. So the RPS drop pr LED looks like this:
 
-![Error Loading Image](https://nza1yw.db.files.1drv.com/y4m6USYxnSlbuP5rdqPGt33GI5r2H3xS7Y-1kNl49tmXtuoqX3WuhMZfYmu9jlHrvoxPxFHZsUAdjM_DCCTBhq8uSM4VadQVsYyByz99doFutQNYjN1-9djwppl7TBDPcLi25Iq1t1OdjcsLmcv9c68Y4O01n0-raTxux0KBm7LmCPi90REtyLDVW5Y0jb0ciAMjFMoE8iXnRuNC1bbg30E8Q?width=551&height=425&cropmode=none)
+![Error Loading Image](https://oda3yw.db.files.1drv.com/y4mB04FS85R0o68KnVC1kdoX5MFEayeChRqTSTTZt6zXK_JuIuTTTStQVq9lbUtfAd6wb7MdBFYxY8gljJ6780AOzsBGilqCAijr6BOhxIOygMxilZbONYo9SGnbouwPTxFQ3P_vPCylCoSFTIIFSUISeN2XsoNQ1EUk2hI246WAMc0rDNpuyckl2yi4_nInGHbk0OuUi8cIwMhVNKyEsn0Zw?width=660&height=561&cropmode=none)
 
-Where we again see the big drops when changing pins, and we see a RPS drop pr LED at:
+And with follow lines for best and worst in each end:
 
--0,53 RPS pr LED
+![Error Loading Image](https://oda2yw.db.files.1drv.com/y4m1kyeqml8RPS15HwWhb4JUH_xB0HvXT0HMCxkfkPhB9pFZdyyVGjWmx3UIRMwhmjH2tWck50cqg-ADxPWb0-Ur1kDsnU6zwcAPaklYTB4AQx1L7zrLaTohNt7Bz85Xpj2omDbnDuSf2UryFOVepnal27FYHyN4gE_Ev8S6OYs-i58AruhdYl8JsRRJcO0VUcHMPY9gLu_8atxez_wIi24Ww?width=658&height=570&cropmode=none)
+
+Where we can see a significant drop in the worst values, while the best values are relative stable. The RPS drop pr LED at the start and in the end is as follows:
+
+-0,53 RPS pr LED at best, and -1,7 RPS pr LED at worst
 
 and at the end:
 
--0,13 RPS pr LED
+-0,06 RPS pr LED at best, and - 0,2 RPS pr LED at worst
 
-So we see a steady drop, else same conclusion as with the others.
+So we see the RPS stabelize towards the end.
 
 ### Beat Wave
 
