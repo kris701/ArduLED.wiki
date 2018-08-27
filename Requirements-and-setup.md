@@ -32,5 +32,6 @@ From a normal standpoint, no, all configurations for the strips are done from th
 
  - Arduino Nano (1M Baud rate)
  - Arduino Uno (1M Baud rate)
+ - Arduino Due (250000 Baud rate)
 
 If you try to use a microcontroller that cannot run at 1M baud rate, you will have to change the first line in cfg.txt at the ArduLED.exe location.
