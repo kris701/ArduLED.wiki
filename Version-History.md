@@ -10,3 +10,4 @@
    - **1.3 New feature:** Introducing a local server API, to control ArduLED from your own program
       - **1.3.1 Optimization:** Did some internal optimization
       - **1.3.2 Bug fixes / Optimization:** Internal bug fixes and optimization
+      - **1.3.3 Bug fixes:** Fixed an issue with Wave type of visualization
