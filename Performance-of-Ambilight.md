@@ -1,4 +1,6 @@
-On this page, the limits of what the Ambilight can do will be testet, these tests may change over time, as more optimizations gets included!
+_Up to date as of version 1.3.3_
+
+**On this page, the limits of what the Ambilight can do will be testet, these tests may change over time, as more optimizations gets included!**
 
 ## Maximize FPS
 
