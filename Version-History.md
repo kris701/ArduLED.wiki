@@ -1,1 +1,12 @@
-wew
+### Versions from 1.0 and up
+
+- **1.0 Other:** Now keeping track of versions, an restructured file tree
+   - **1.1 New feature:** New update notification system made!
+      - **1.1.1 Bug fix:** The block sample split is now visable when pressing Show/Hide blocks
+   - **1.2 Optimization:** Ambilight can now run at even higher LED resolutions
+      - **1.2.2 Optimization:** Optimized ambilight
+      - **1.2.5 Other:** Compression mode is now mandatory
+      - **1.2.7 Optimization:** Made some optimizations on the Ambilight section.
+   - **1.3 New feature:** Introducing a local server API, to control ArduLED from your own program
+      - **1.3.1 Optimization:** Did some internal optimization
+      - **1.3.2 Bug fixes / Optimization:** Internal bug fixes and optimization
