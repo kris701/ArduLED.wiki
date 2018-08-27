@@ -23,7 +23,27 @@ In conclusion, if you want high performance with beat, i recomment that you put 
 
 ### Spectrum Beat
 
+Spectrum beat is a bit difrent, since the RPS highly depends on what data is being send, since the data of example:
 
+255;255;255
 
+is much larger than:
 
+0;0;0
+
+So the performance of the spectrum beat can wiggle a lot. That being said, we can still get an approxiamte like before:
+
+![Error Loading Image](https://nza3yw.db.files.1drv.com/y4m5NOkQJ60KvjH1IHLOA2P3-LTbj5l1PEcME_ipL2AEZMajTmVpo3lfwyksJAG0ExOOiH9J9P7R6zotMKSaWhoBZgVgvQOKeEmL7ng-BYrrgaFW1FHd0mno0dQ2a5_4zxZQ_ubPexNEq9KoJkA2czE4SRQCSku0QICV81UhEHytON_vj7iDa4U4nWiE6GzmWnaKYOdHowRTEpY-j67lqz9eA?width=500&height=410&cropmode=none)
+
+Same as before with the vertical lines, we can again see a drop, however there is a significant drop after the seccond line. The RPS drop pr LED is as follows (again assuming linary):
+
+-0,33 RPS pr LED
+
+while at the end we have:
+
+-0,22 RPS pr LED
+
+In conclusion, the RPS of this mode can change a lot, so these results are not that conclusive, however it does give an approximate of what to expect.
+
+### Spectrum Wave
 
