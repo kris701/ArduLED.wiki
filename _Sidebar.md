@@ -10,3 +10,4 @@
   - [Ambilight Mode](https://github.com/kris701/ArduLED/wiki/Ambilight-Mode)
   - [Server API](https://github.com/kris701/ArduLED/wiki/Server-API)
   - [Configure Setup](https://github.com/kris701/ArduLED/wiki/Configure-Setup)
+- [**Version History**](https://github.com/kris701/ArduLED/wiki/Version-History)
