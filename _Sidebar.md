@@ -12,4 +12,4 @@
   - [Configure Setup](https://github.com/kris701/ArduLED/wiki/Configure-Setup)
 - [**Version History**](https://github.com/kris701/ArduLED/wiki/Version-History)
 - **Performance**
-  - [Visualizer](https://github.com/kris701/ArduLED/wiki/Limit-testing-on-Visualizer)
+  - [Visualizer](https://github.com/kris701/ArduLED/wiki/Performance-of-Visualizer)
