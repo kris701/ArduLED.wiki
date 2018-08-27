@@ -13,3 +13,4 @@
 - [**Version History**](https://github.com/kris701/ArduLED/wiki/Version-History)
 - **Performance**
   - [Visualizer](https://github.com/kris701/ArduLED/wiki/Performance-of-Visualizer)
+  - [Ambilight](https://github.com/kris701/ArduLED/wiki/Performance-of-Ambilight)
