@@ -21,4 +21,4 @@ When the transfer state is complete, and if you configures your setup correctly,
 
 To make it easier to setup a series, you can check the **Click to setup series ID checkbox**, where you can set the series by clicking on a box. This can be seen here:
 
-![](https://vtvrtg.db.files.1drv.com/y4m0vlrohleQjD1DY-LrCYCBnQZATlHG2oREsWOSLa5L2pODytIbsq5_JbZ6RZ_pA-nctvS5ew2RRcsiES0SXPr_YGJO2uJ86cJsAb9y9azvCtr_YmwtvObphSOQEOExbzEGIRHXB4wE0LqOocA_x6POPOT7Umm-WMF9K_79wTA8ygwweGgS188rbSHZu8P06fpjvpIyZHaUuah9A5t4KmyzA/clicktosetseries.gif?psid=1)
+![](https://vtvrtg.db.files.1drv.com/y4m0vlrohleQjD1DY-LrCYCBnQZATlHG2oREsWOSLa5L2pODytIbsq5_JbZ6RZ_pA-nctvS5ew2RRcsiES0SXPr_YGJO2uJ86cJsAb9y9azvCtr_YmwtvObphSOQEOExbzEGIRHXB4wE0LqOocA_x6POPOT7Umm-WMF9K_79wTA8ygwweGgS188rbSHZu8P06fpjvpIyZHaUuah9A5t4KmyzA/clicktosetseries.gif?psid=1) _(Setting up the software IDs is much easier now, however im to lazy to update the gif)_
