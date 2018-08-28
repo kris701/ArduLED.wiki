@@ -1,5 +1,10 @@
 ### Table of Content
 
+* [Overview](https://github.com/kris701/ArduLED/wiki/Fade-Colors#overview)
+* [RGB Values](https://github.com/kris701/ArduLED/wiki/Fade-Colors#rgb-values)
+* [Fade speed and factor](https://github.com/kris701/ArduLED/wiki/Fade-Colors#fade-speed-and-factor)
+* [Brightness](https://github.com/kris701/ArduLED/wiki/Fade-Colors#brightness)
+
 ### Overview
 
 This is the simplest function of the program to use.
@@ -25,7 +30,7 @@ These two values, **Fade Speed** and **Fade Factor** determin how fast, and how 
 
 Everytime a jump have been made, the Previous Color values changes to the current colors, and then the function starts from the top again, after a delay, determined by the Fade Speed are made. 
 
-### Example
+**Example**
 
 We can make an example:
 
