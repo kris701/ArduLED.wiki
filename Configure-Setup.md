@@ -1,3 +1,10 @@
+### Table of Content
+
+* [Overview](https://github.com/kris701/ArduLED/wiki/Configure-Setup#overview)
+* [RGB Color order](https://github.com/kris701/ArduLED/wiki/Configure-Setup#rgb-color-order)
+
+### Overview
+
 Most of this is said under [First Startup](https://github.com/kris701/ArduLED/wiki/First-Startup), however there are some extra tips and tricks that you can do with the configuration of a setup.
 
 ### RGB Color order
