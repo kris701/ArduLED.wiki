@@ -1,3 +1,11 @@
+### Table of Content
+
+* [What you need](https://github.com/kris701/ArduLED/wiki/Requirements-and-setup#what-you-need)
+* [What are the limits of this program?](https://github.com/kris701/ArduLED/wiki/Requirements-and-setup#what-are-the-limits-of-this-program)
+* [How do i set it up?](https://github.com/kris701/ArduLED/wiki/Requirements-and-setup#how-do-i-set-it-up)
+* [Do i need to configure anything in the .ino file?](https://github.com/kris701/ArduLED/wiki/Requirements-and-setup#do-i-need-to-configure-anything-in-the-ino-file)
+* [Current knows supported microcontrollers](https://github.com/kris701/ArduLED/wiki/Requirements-and-setup#current-known-supported-microcontrollers)
+
 ##  What you need
 
 The requirements for this program is very simple.
@@ -12,7 +20,7 @@ Thats it! All configurations are done from the PC, so you only have to upload th
 
 ## What are the limits of this program?
 
-This program supports up to 8 LED strips, at a total of 128 LEDs stable (in normal mode, possable to run more in compression mode). It is possable to push that number at bit higher, but it is not recommended, since most Arduinos only have 2kb og memory.
+The main limits when it comes to the amount of LEDs you can run, depends on what microcontroller you use. A normal Arduino have 2kb of memory, and every LED takes up one byte. That would mean that you could run almost 700 LEDs with nothing else on the Arduino. To make sure there is also space for variables use by the Arduino, it is more likly arround 500 LEDs you can run at a max.
 
 The pins that are supported are preset to pin 0 to 7. (These can be changed if desired in the .ino file)
 
