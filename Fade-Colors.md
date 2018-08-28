@@ -1,3 +1,7 @@
+### Table of Content
+
+### Overview
+
 This is the simplest function of the program to use.
 It have five options RGB values, fade speed and fade factor:
 
