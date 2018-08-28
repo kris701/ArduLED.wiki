@@ -1,3 +1,12 @@
+### Table of Content
+
+* [Overview](https://github.com/kris701/ArduLED/wiki/Server-API#overview)
+* [Server Settings](https://github.com/kris701/ArduLED/wiki/Server-API#server-settings)
+* [Test Program](https://github.com/kris701/ArduLED/wiki/Server-API#test-program)
+* [The API Commands](https://github.com/kris701/ArduLED/wiki/Server-API#the-api-commands)
+
+### Overview
+
 A new feature is a server API, so that you can make a program yourself, that can use the features of ArduLED.
 
 ### Server Settings
