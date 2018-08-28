@@ -1,5 +1,12 @@
 ### Table of Content
 
+* [Overview](https://github.com/kris701/ArduLED/wiki/The-Visualizer#overview)
+* [Selecting basic audio settings](https://github.com/kris701/ArduLED/wiki/The-Visualizer#selecting-basic-audio-settings)
+* [Basic trackbar settings](https://github.com/kris701/ArduLED/wiki/The-Visualizer#basic-trackbar-settings)
+* [The Beat Zone](https://github.com/kris701/ArduLED/wiki/The-Visualizer#the-beat-zone)
+* [Configuring the spectrums](https://github.com/kris701/ArduLED/wiki/The-Visualizer#configuring-the-spectrums)
+* [The diffrent Visualization Types](https://github.com/kris701/ArduLED/wiki/The-Visualizer#the-diffrent-visualization-types)
+
 
 ### Overview
 
@@ -86,7 +93,7 @@ Then there is also a checkbox, that says **Auto Scale Values**, what this does, 
 
 With this you can make some fairly interesting functions, that display in its own unique way.
 
-### The diffrent Visualization Types
+## The diffrent Visualization Types
 
 As said earlier, there are six diffrent visualization types:
 
@@ -97,7 +104,7 @@ As said earlier, there are six diffrent visualization types:
 - "Beat Wave" Beat
 - Full Spectrum
 
-**Beat**
+### **Beat**
 
 ![Error Loading Image](https://pdbibq.db.files.1drv.com/y4m8B3QP3QSx9FoVFlii9g1eeEutuE_6ga_npCV8IdIz8bhM79pAh8vS9Zw_sl47SCFsHGj69_YCnBe7Ai_vXGkVvBJqEF4nk4flQwPukxnVTkPMGW43iJrxwotcolrnk3Tay2A_SPE06SvFcRq50IQWiOqDHQsmSit1JW8ThmkSPreGz9voqAvKkG4phbqdE_0oUkd8ufEjVrdNmooPgEapg/beat1_optim.gif?psid=1)
 
@@ -114,7 +121,7 @@ Beat is a the first type. What this does, is taking the previous color value, ex
 
 Where the Arduino then takes that value, and times it with the LEDs current color.
 
-**Spectrum Beat**
+### **Spectrum Beat**
 
 ![Error Loading Image](https://pdbgbq.db.files.1drv.com/y4maxKYqo6eB0T0qaPHKonxQ8THJ9oJK2_tZBMtbCvpATVHuEdPwsj1cfkVlF1uloGPRY5q8T6vOKrRj4F2lcvFBgmMGN-aQGLIOwxRNTYFlYuSVJDfB1C-klCajU73lasI222SDC4Cpyk549-lrOp2lWKdYqN7bDNGZALcyJVlTc7DkNuunKwxtd947-GfnMbWQr1jSiwDR-Cl5QYalb-UYw/spectrumbeat1_optim.gif?psid=1)
 
@@ -142,13 +149,13 @@ Works on the same priciple as Beat, however it now uses a spectrum, defined from
 
 Where the EndRed, EndGreen and EndBlue values, are the once thats going to be displayed on all the LEDs.
 
-**Spectrum Wave**
+### **Spectrum Wave**
 
 ![Error Loading Image](https://pdbfbq.db.files.1drv.com/y4mZwi_cIuCkGnU4KZYN21KlOsK-ucCnLgoeL3KoqRt4dwXz74NLzjKPOti9Af2kgjLWYGcIxoLg0UlKNAx7CCvvEl9FHhgrCIGuOIgOyG-hk-xohBMEX4WBl4TviiFbQyMDgoNfDd-9KmcSP4f_Rh0NEbcVnPKYbVE205rYa8GV_7KUWIDicopd-qQ6mo35gqJtb2miRoqyQMPnUcDAvA8Fg/spectrumwave1_optim.gif?psid=1)
 
 This uses the same spectrum as the Spectrum Beat, however it displays in a wave. Meaning that the series you gave the LEDs in the start, is now used here. What it does is color the first pixel in the series, with the color given from the computer. At the same time, all the LED's color shift a spot, so all the colors move one pixel. This then gives an impression of a wave, hence the name. This mode, as well as the previous Spectrum mode, allows for very specialized functions, that fit a special song.
 
-**Beat Wave**
+### **Beat Wave**
 
 ![Error Loading Image](https://ptbibq.db.files.1drv.com/y4mTbcXtlnHtad9OKHPcUx0c8fHtWBCnY2NIP62Rs2SDg9Wxuu4GxPrmbLbjI_VeN2msFz5Oh1cQaOgDi0Ni_Vqv2GqA5RQ2m2tqByJS0mBJeon9ZZCjWYzSQHzMvvYMHgfOShh1ed-Kc2H1bS_HMCuwyKKVzfCdSVXu60oU_oF4yxmshF9b7w6nwtN82C6AO7IioZKeUJRb1BJwWlJZajAhA/beatwave1_optim.gif?psid=1)
 
@@ -182,13 +189,13 @@ An example of this could be as follows:
 
 The green bar shows where on the chart we are. So at that point (marked with an orange line) you can see that the color red is at 255 in the top, while green is about 80 and blue is not there. That means that the color 255:80:0 is being send to the first LED in the series.
 
-**"Beat Wave" Beat**
+### **"Beat Wave" Beat**
 
 ![Error Loading Image](https://ptbhbq.db.files.1drv.com/y4mn7RSwHL1MCRDMddhgMNmEfCdhPEfr7BQ5UtpzHbkNUXXBCDpdfxONl_w0wHiKlKbLGF8Euyap4Dgg_JTyzQBPkLnpNUpTCw2k81WUyWS6jTWvvH6o4qxhTIKYFnWz37yjNfuC9N8xwFYcFo3psfZklpiShwhzS8bJpd6AeAFDHIGkTLprupep5i8L6_Z0cVFlJ1GgESaPGDTPDORkucBWg/beatwavebeat1_optim.gif?psid=1)
 
 "Beat wave" Beat uses the same values as Beat Wave, however it displays it in a Beat style. So that all the LEDs show the color chossen in the Beat Wave Settings panel.
 
-**Full Spectrum**
+### **Full Spectrum**
 
 ![Error Loading Image](https://ptbgbq.db.files.1drv.com/y4m4J9QMBu9c83BNXCHSa-RqnM9iwZ0WyFDZsZBhtLWUROujeNxICmdfQnAhZWcaoTC_yTc0gBWIodyAxU9n7PWM7YVLI1g8ocxzV3zg9fVo8dVANwmTrfGm7NduKASVUfjOVy23fspTV_80DDDWtHPu_hJHPCiMxpi5CQfMLanCVmlRkVXQ2UXB6ZA1Pcqql1SDdwFIirSmmOoxIO7n4_oNw/fullspectrum1_optim.gif?psid=1)
 
