@@ -16,6 +16,15 @@ The biggest part of this program is its visualizer, it is capable of many diffre
 
 ![Error Loading Image](https://1kr5kq.db.files.1drv.com/y4mGbpQd9OpTTGkLnM4RSZU_5JmUeG9aUU3TV-01GXFZ70xCdlr7LCHBKHLw2snLL9jOz6triJfjO5oUtkVUhJM7xHWpV-b94cqYaBZujd1HWwpCFGD65GSOABBJ9g8MSN-PPlbZW_USY_GgP8qvis1RN34ZmCLCfYJwJJ1uNFJKL3stRyTcsqAjKs7T8mmWOtb_DyGALYb3hRL0bKjZeVJvg/frontpage2optim3.gif?psid=1?width=600&height=338&cropmode=none)
 
+And some videos to show it off aswell:
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=wO1lcUYyOJ4
+" target="_blank"><img src="http://img.youtube.com/vi/wO1lcUYyOJ4/0.jpg" 
+alt="Error Loading Image" width="300" height="225" border="10" /></a>
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=eUrZAZ-59ig
+" target="_blank"><img src="http://img.youtube.com/vi/eUrZAZ-59ig/0.jpg" 
+alt="Error Loading Image" width="300" height="225" border="10" /></a>
+
 ![Error Loading Image](https://0qpktq.db.files.1drv.com/y4mUJLu_pH9rzizFVTlwT_ePOA2yhYWoiGTKeSD4qy6_Gx33yJ0OLEHwV4mVStctPgx7G2Eu44HTF7Jfa6qae1WtQrf3c_mRDRMyZVYgYT28ZQXpOtJrPuwXzvK849C5-aDM4VofmLYTCl_9yrrFaecW8ipFnZQShjeLiQfHMaXuLQzwWiJzEiKuvQyl5XJY6MXP9Fwrmp9Ywtj0rLFUrfcmQ/fadecolorslabel.png?psid=1?width=914&height=113&cropmode=none)
 
 Fade from colors to colors! Choose between red, green and blue values, as well as the delay between fade steps and the factor to fade with.
