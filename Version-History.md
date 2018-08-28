@@ -13,3 +13,4 @@
       - **1.3.3 Bug fixes:** Fixed an issue with Wave type of visualization
       - **1.3.4 Bug fixes:** Fixed an issue with the Arduino side (Sometimes, a "box" from configure setup would just be ignored)
       - **1.3.5 Optimization:** Made some serius optimization of the Ambilight
+      - **1.3.6 Optimization:** Added a new compression method for the Ambilight
