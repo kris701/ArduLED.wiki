@@ -1,6 +1,6 @@
 ### Table of Content
 
-* [Overview](aasas)
+* [Overview](https://github.com/kris701/ArduLED/wiki/Main-Menu#overview)
 * [Changing Modes](https://github.com/kris701/ArduLED/wiki/Main-Menu#changing-modes)
 * [Changing Languages](https://github.com/kris701/ArduLED/wiki/Main-Menu#changing-languages)
 * [Auto Hide](https://github.com/kris701/ArduLED/wiki/Main-Menu#auto-hide)
