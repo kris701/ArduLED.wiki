@@ -1,3 +1,8 @@
+### Table of Content
+
+
+### Overview
+
 The visualizer is by far the most advanced part of this project. However that also means that you can make some fairly advanced stuff with it.
 
 ![](https://vnvwqq.db.files.1drv.com/y4mQmYO0a7cclEAZi8fKcrXptNeptwstWldHn-hh1F3bbsUCny3VnPGrGNLGhh_TA1wobBGr2o2jp-63yZ7l87qSljEZxkpBiP8k3oZfLaYrYDqpe_Vg0gby7G5GtOQCtyRsHq0IjSSHonT3a4osBlH1LCpym0ecXufn2KuCJnh7oCMfTKRH0DRLghTqcBgxZyIXV5PYDjkjNmDwSP4pq0VZA/visualizergif.gif?psid=1)
