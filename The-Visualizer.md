@@ -6,7 +6,12 @@
 * [The Beat Zone](https://github.com/kris701/ArduLED/wiki/The-Visualizer#the-beat-zone)
 * [Configuring the spectrums](https://github.com/kris701/ArduLED/wiki/The-Visualizer#configuring-the-spectrums)
 * [The diffrent Visualization Types](https://github.com/kris701/ArduLED/wiki/The-Visualizer#the-diffrent-visualization-types)
-
+    * [Beat](https://github.com/kris701/ArduLED/wiki/The-Visualizer#beat)
+    * [Spectrum Beat](https://github.com/kris701/ArduLED/wiki/The-Visualizer#spectrum-beat)
+    * [Spectrum Wave](https://github.com/kris701/ArduLED/wiki/The-Visualizer#spectrum-wave)
+    * [Beat Wave](https://github.com/kris701/ArduLED/wiki/The-Visualizer#beat-wave)
+    * ["Beat Wave" Beat](https://github.com/kris701/ArduLED/wiki/The-Visualizer#beat-wave-beat)
+    * [Full Spectrum](https://github.com/kris701/ArduLED/wiki/The-Visualizer#full-spectrum)
 
 ### Overview
 
