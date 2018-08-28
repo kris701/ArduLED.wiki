@@ -1,3 +1,16 @@
+### Table of Content
+
+* [Overview](https://github.com/kris701/ArduLED/wiki/Performance-of-Visualizer#overview)
+* [LEDs vs RPS](https://github.com/kris701/ArduLED/wiki/Performance-of-Visualizer#leds-vs-rps)
+    * [Beat](https://github.com/kris701/ArduLED/wiki/Performance-of-Visualizer#beat)
+    * [Spectrum Beat](https://github.com/kris701/ArduLED/wiki/Performance-of-Visualizer#spectrum-beat)
+    * [Spectrum Wave](https://github.com/kris701/ArduLED/wiki/Performance-of-Visualizer#spectrum-wave)
+    * [Beat Wave](https://github.com/kris701/ArduLED/wiki/Performance-of-Visualizer#beat-wave)
+    * ["Beat Wave" Beat](https://github.com/kris701/ArduLED/wiki/Performance-of-Visualizer#beat-wave-beat)
+    * [Full Spectrum](https://github.com/kris701/ArduLED/wiki/Performance-of-Visualizer#full-spectrum)
+
+### Overview
+
 _Up to date as of version 1.3.3 - Testet with an Arduino Nano_
 
 **On this page, the limits of what the Visualizer can do will be testet, these tests may change over time, as more optimizations gets included!**
