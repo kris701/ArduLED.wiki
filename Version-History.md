@@ -1,6 +1,6 @@
 ### Versions from 1.0 and up
 
-- **1.0 Other:** Now keeping track of versions, an restructured file tree
+- **1.0 Other:** Now keeping track of versions, and restructured file tree
    - **1.1 New feature:** New update notification system made!
       - **1.1.1 Bug fix:** The block sample split is now visable when pressing Show/Hide blocks
    - **1.2 Optimization:** Ambilight can now run at even higher LED resolutions
@@ -11,3 +11,4 @@
       - **1.3.1 Optimization:** Did some internal optimization
       - **1.3.2 Bug fixes / Optimization:** Internal bug fixes and optimization
       - **1.3.3 Bug fixes:** Fixed an issue with Wave type of visualization
+      - **1.3.4 Bug fixes:** Fixed an issue with the Arduino side (Sometimes, a "box" from configure setup would just be ignored)
