@@ -1,3 +1,12 @@
+### Table of Content
+
+* [Overview](https://github.com/kris701/ArduLED/wiki/Instructions-Mode#overview)
+* [Adding Items](https://github.com/kris701/ArduLED/wiki/Instructions-Mode#adding-items)
+* [Moving and removing instructions](https://github.com/kris701/ArduLED/wiki/Instructions-Mode#moving-and-removing-instructions)
+* [Making it run](https://github.com/kris701/ArduLED/wiki/Instructions-Mode#making-it-run)
+* [Saving and loading](https://github.com/kris701/ArduLED/wiki/Instructions-Mode#saving-and-loading)
+
+### Overview
 
 In this mode, you can make a set of instructions for the LEDs to be run in the background. 
 
