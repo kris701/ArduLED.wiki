@@ -1,3 +1,10 @@
+### Table of Content
+
+* [Overview](https://github.com/kris701/ArduLED/wiki/Performance-of-Ambilight#overview)
+* [Maximize FPS](https://github.com/kris701/ArduLED/wiki/Performance-of-Ambilight#maximize-fps)
+
+### Overview
+
 _Up to date as of version 1.3.3 - Testet with an Arduino Nano_
 
 **On this page, the limits of what the Ambilight can do will be testet, these tests may change over time, as more optimizations gets included!**
