@@ -1,3 +1,11 @@
+### Table of Content
+
+* [Overview](https://github.com/kris701/ArduLED/wiki/Individual-LED-Control#overview)
+* [The Setup](https://github.com/kris701/ArduLED/wiki/Individual-LED-Control#the-setup)
+* [Sending Colors](https://github.com/kris701/ArduLED/wiki/Individual-LED-Control#sending-colors)
+
+### Overview
+
 In this panel you can control an individual LED. 
 
 ![](https://vnvyqq.db.files.1drv.com/y4mJKk88ocsro2UZqXCudv3T2NY3cnIciFNgAYchlfiyFZRcyb4_wdS9BNGNlRBIvuOoErpIMsCN4qaHlr45Nh-cDem7HlsWv5ZVC4xsx58ZXCwCW3LhDPyM6xfS8j3uDvCWmX-JpGJIemfXHEjRIJGUjipyikMf_JRW8XmmTozbrwfGVlUuh-HpXR9myUuKltp-OEf5MHFzhb9w890dfx35w/individualcolorsgif.gif?download&psid=1)
