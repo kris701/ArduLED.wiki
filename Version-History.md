@@ -16,3 +16,4 @@
       - **1.3.6 Optimization:** Added a new compression method for the Ambilight
       - **1.3.7 Bug fixes:** Arduino IDE could not compile, all of a sudden missing declarations
    - **1.4 Optimization / Bug fixes:** Serious internal optimization. Added wait until in instructions mode, made made the server more stable
+      - **1.4.1 Bug fixes:** Fixed some issues with ambilight
