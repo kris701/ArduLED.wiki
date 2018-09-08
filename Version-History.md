@@ -17,3 +17,4 @@
       - **1.3.7 Bug fixes:** Arduino IDE could not compile, all of a sudden missing declarations
    - **1.4 Optimization / Bug fixes:** Serious internal optimization. Added wait until in instructions mode, made made the server more stable
       - **1.4.1 Bug fixes:** Fixed some issues with ambilight
+      - **1.4.4 New feature:** New mode! Intoducing Animations mode, updating the wiki now
