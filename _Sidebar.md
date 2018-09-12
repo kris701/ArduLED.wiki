@@ -10,6 +10,7 @@
   - [Ambilight Mode](https://github.com/kris701/ArduLED/wiki/Ambilight-Mode)
   - [Server API](https://github.com/kris701/ArduLED/wiki/Server-API)
   - [Configure Setup](https://github.com/kris701/ArduLED/wiki/Configure-Setup)
+  - [Animation Mode](https://github.com/kris701/ArduLED/wiki/Animation-Mode)
 - [**Version History**](https://github.com/kris701/ArduLED/wiki/Version-History)
 - **Performance**
   - [Visualizer](https://github.com/kris701/ArduLED/wiki/Performance-of-Visualizer)
