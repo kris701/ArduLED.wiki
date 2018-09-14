@@ -37,13 +37,17 @@ There is a preset number of commands to choose from, wich are listed here:
 | GETVISUALIZERCONFIGS() | Gets the name of all the current config files in the visualizer config folder.
 | AMBILIGHT(bool StartAmbilight, bool StopAmbilight, bool ShowOrHideBlocks, bool AutosetOffsets, string ConfigName)      | **bool StartAmbilight:** Tells to start the ambilight <br> **bool StopAmbilight:** Tells to stop the ambilight <br> **bool ShowOrHideBlocks:** Shows or hides the blocks is set to true <br> **bool AutosetOffsets:** Autosets offsets <br> **string ConfigName:** The name of the .txt file to use as a ambilight configuration
 | GETAMBILIGHTCONFIGS() | Gets the name of all the current config files in the ambilight config folder.
+| ANIMATION(bool StartAnimation, bool StopAnimation, bool LoopState, string ConfigName | **bool StartAnimation:** Tells to start the Animation <br> **bool StopAnimation:** Tells to stop the Animation <br> **bool LoopState:** Tells weather to loop the animation or not <br> **string ConfigName:** The name of the .txt file to use as a Animation configuration
+| GETANIMATIONCONFIGS() | Gets the name of all the current config files in the animations config folder.
+| INSTRUCTIONS(bool StartInstructions, bool StopInstructions, bool LoopState, string ConfigName | **bool StartInstructions:** Tells to start the Instructions <br> **bool StopInstructions:** Tells to stop the Instructions <br> **bool LoopState:** Tells weather to loop the Instructions or not <br> **string ConfigName:** The name of the .txt file to use as a Instructions configuration
+| GETINSTRUCTIONSCONFIGS() | Gets the name of all the current config files in the instructions config folder.
 | CLICKBUTTON(string ButtonName, int ButtonID)      | **string ButtonName:** What button to press <br> **int ButtonID:** If there are more than one button with this name, then the index can be selected here (however 0 is usually a normal value to use)
 | SETTEXTCONTROL(string TextboxName, int TextboxID, string Text)      | **string TextboxName:** What textbox to edit <br> **int TextboxID:** If there are more than one textbox with this name, then the index can be selected here (however 0 is usually a normal value to use) <br> **string Text:** The string to put into the text field
 | SETTACKBARCONTROL(string TrackbarName, int TrackbarID, int Value)      | **string TrackbarName:** What trackbar to edit <br> **int TrackbarID:** If there are more than one trackbar with this name, then the index can be selected here (however 0 is usually a normal value to use) <br> **int Value:** What value to set the trackbar to
 | SETNUMERICCONTROL(string NumericUpDownName, int NumericUpDownID, int Value)      | **string NumericUpDownName:** What NumericUpDown to edit <br> **int NumericUpDownID:** If there are more than one NumericUpDown with this name, then the index can be selected here (however 0 is usually a normal value to use) <br> **int Value:** What value to set the NumericUpDown to
 | SETCOMBOBOXINDEXCONTROL(string ComboBoxName, int ComboBoxID, int Index)      | **string ComboBoxName:** What ComboBox to edit <br> **int ComboBoxID:** If there are more than one ComboBox with this name, then the index can be selected here (however 0 is usually a normal value to use) <br> **int Index:** What index to set the combobox to
 
-As well as some return codes:
+As well as some return codes (These are by default commented out, can be found under ServerAPISection.c):
 
 | Return code  | Function                       |
 | ------------ |:------------------------------:|
