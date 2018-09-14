@@ -1,6 +1,7 @@
 ### Table of Content
 
 * [Overview](https://github.com/kris701/ArduLED/wiki/Configure-Setup#overview)
+* [Basic Settings](https://github.com/kris701/ArduLED/wiki/Animation-Mode#basic-settings)
 
 ### Overview
 
