@@ -47,7 +47,7 @@ There is a preset number of commands to choose from, wich are listed here:
 | SETNUMERICCONTROL(string NumericUpDownName, int NumericUpDownID, int Value)      | **string NumericUpDownName:** What NumericUpDown to edit <br> **int NumericUpDownID:** If there are more than one NumericUpDown with this name, then the index can be selected here (however 0 is usually a normal value to use) <br> **int Value:** What value to set the NumericUpDown to
 | SETCOMBOBOXINDEXCONTROL(string ComboBoxName, int ComboBoxID, int Index)      | **string ComboBoxName:** What ComboBox to edit <br> **int ComboBoxID:** If there are more than one ComboBox with this name, then the index can be selected here (however 0 is usually a normal value to use) <br> **int Index:** What index to set the combobox to
 
-As well as some return codes (These are by default commented out, can be found under ServerAPISection.c):
+As well as some return codes (These are by default commented out, can be found under ServerAPISection.cs):
 
 | Return code  | Function                       |
 | ------------ |:------------------------------:|
