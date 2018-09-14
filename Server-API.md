@@ -7,6 +7,8 @@
 
 ### Overview
 
+**_Up to date as of version 1.5.1_**
+
 A new feature is a server API, so that you can make a program yourself, that can use the features of ArduLED.
 
 ### Server Settings
@@ -27,10 +29,14 @@ There is a preset number of commands to choose from, wich are listed here:
 
 | Command                                 | Function      |
 | --------------------------------------- |:-------------:|
+| GETTOTALLEDCOUNT() | Gets the current total LED count in the currently send setup
+| GETSERVERNAME() | Gets the name of the server
 | FADECOLOR(bool FromZero, int FromID, int ToID, int R, int G, int B, int FadeSpeed, int FadeFactor)      | **bool FromZero:** If the program is to first set the LEDs to RGB code 0 0 0, before sending the desired colors <br> **int FromID:** From what Software ID to start from <br> **int ToID:** To what Software ID to go to <br> **int R:** The color code for Red (0-255) <br> **int G:** The color code for Green (0-255) <br> **int B:** The color code for Blue (0-255) <br> **int FadeSpeed:** The speed in ms it take for each color jump (see the Fade Colors section for more info) <br> **int FadeFactor:** The factor of how hard to make each color jump (the value 10 would be equal to a fade factor of 0.1) (see the Fade Colors section for more info)
 | INDIVIDUALCOLOR(int Pin, int ID, int R, int G, int B)      | **int Pin:** The Pin on your Arduino that the LED string is connected to <br> **int ID:** What Hardware ID to use <br> **int R:** The color code for Red (0-255) <br> **int G:** The color code for Green (0-255) <br> **int B:** The color code for Blue (0-255)
-| VISUALIZER(bool StopVisualizer, string ConfigName)      | **bool StopVisualizer:** Tells to stop the visualizer <br> **string ConfigName:** The name of the .txt file to use as a visualizer configuration
-| AMBILIGHT(bool StopAmbilight, bool ShowOrHideBlocks, bool AutosetOffsets, string ConfigName)      | **bool StopAmbilight:** Tells to stop the ambilight <br> **bool ShowOrHideBlocks:** Shows or hides the blocks is set to true <br> **bool AutosetOffsets:** Autosets offsets <br> **string ConfigName:** The name of the .txt file to use as a ambilight configuration
+| VISUALIZER(bool StartVisualizer, bool StopVisualizer, string ConfigName)      | **bool StartVisualizer:** Tells to start the visualizer <br> **bool StopVisualizer:** Tells to stop the visualizer <br> **string ConfigName:** The name of the .txt file to use as a visualizer configuration
+| GETVISUALIZERCONFIGS() | Gets the name of all the current config files in the visualizer config folder.
+| AMBILIGHT(bool StartAmbilight, bool StopAmbilight, bool ShowOrHideBlocks, bool AutosetOffsets, string ConfigName)      | **bool StartAmbilight:** Tells to start the ambilight <br> **bool StopAmbilight:** Tells to stop the ambilight <br> **bool ShowOrHideBlocks:** Shows or hides the blocks is set to true <br> **bool AutosetOffsets:** Autosets offsets <br> **string ConfigName:** The name of the .txt file to use as a ambilight configuration
+| GETAMBILIGHTCONFIGS() | Gets the name of all the current config files in the ambilight config folder.
 | CLICKBUTTON(string ButtonName, int ButtonID)      | **string ButtonName:** What button to press <br> **int ButtonID:** If there are more than one button with this name, then the index can be selected here (however 0 is usually a normal value to use)
 | SETTEXTCONTROL(string TextboxName, int TextboxID, string Text)      | **string TextboxName:** What textbox to edit <br> **int TextboxID:** If there are more than one textbox with this name, then the index can be selected here (however 0 is usually a normal value to use) <br> **string Text:** The string to put into the text field
 | SETTACKBARCONTROL(string TrackbarName, int TrackbarID, int Value)      | **string TrackbarName:** What trackbar to edit <br> **int TrackbarID:** If there are more than one trackbar with this name, then the index can be selected here (however 0 is usually a normal value to use) <br> **int Value:** What value to set the trackbar to
