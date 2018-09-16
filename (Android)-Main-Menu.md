@@ -1,3 +1,5 @@
+**_Up to date as of version 1.5.2_**
+
 When starting the app (assuming its not the first time, if so you will be meet with the connection settings page) you will get to the main menu:
 
 ![Error Loading Image](https://v17f8g.db.files.1drv.com/y4mwxBcYvlS2pLi0pedq2CgfRkcYRRiICQf1hid2FC5f3ghpMJXtIpbeUdXHC-qVxqZa5eyeT6SDpy7pI-ysDDljWpz3MBneqtyTW0M3dzhQONURHKGEiMaw641N1G_NWnjF_i9-71KU4aaBMnAVOBxVdRRF7bYJwE5ytwRyXkmpBYkWa4Na_3VQfyPAsJn_QNuj6A3NelRTu1cSnbV5dpFJA?width=371&height=660&cropmode=none)
