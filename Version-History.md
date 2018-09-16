@@ -20,3 +20,4 @@
       - **1.4.4 New feature:** New mode! Intoducing Animations mode, updating the wiki now
    - **1.5 New Feature / Bug fixes:** Big update! A new app added! as well as multiple fixes here and there.
       - **1.5.1 Bug fixes / optimizations:** Updates to the app, bug fixes and some optimizations
+      - **1.5.2 Bug fixes:** Somehow i have missed the incorrect icon for this long, now shows AL and not AB
