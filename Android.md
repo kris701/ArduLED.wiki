@@ -1,6 +1,6 @@
 ### Table of Content
 
-* [Overview](https://github.com/kris701/ArduLED/wiki/ArduLED-Remote#overview)
+* [Overview](https://github.com/kris701/ArduLED/wiki/Android#overview)
 * [_Main Menu_](https://github.com/kris701/ArduLED/wiki/(Android)-Main-Menu)
 * [_Fade Colors_](https://github.com/kris701/ArduLED/wiki/(Android)-Fade-Colors)
 * [_Visualizer Settings_](https://github.com/kris701/ArduLED/wiki/(Android)-Visualizer-Settings)
