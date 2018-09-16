@@ -1,3 +1,5 @@
+**_Up to date as of version 1.5.2_**
+
 When you enter the Fade colors section, you are meet with this:
 
 ![Error Loading Image](https://mnjdqg.db.files.1drv.com/y4mVtMRI3e6dqarhNqEt-f-SjhXbDbcgEY7hSBoIxOmdKqkGBbQOrmLbT0u1EFLz16WuuONeAqUiOQChft7OmLP-A2krkYf4lsHtIGOZkJhtxJweO0uEa1yz914PSusy3GSJMsXXKeLrOpsvc16s6Rdzl-_3HIU6ITcwWrSvWiMpMFZZMIiNZigVaRUOTLyg1AuD-Pr9ciOFAUigC_IA81NgA?width=371&height=660&cropmode=none)
