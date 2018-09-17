@@ -7,7 +7,7 @@
 
 ### Overview
 
-**_Up to date as of version 1.5.1_**
+**_Up to date as of version 1.5.3_**
 
 A new feature is a server API, so that you can make a program yourself, that can use the features of ArduLED.
 
@@ -46,6 +46,10 @@ There is a preset number of commands to choose from, wich are listed here:
 | SETTACKBARCONTROL(string TrackbarName, int TrackbarID, int Value)      | **string TrackbarName:** What trackbar to edit <br> **int TrackbarID:** If there are more than one trackbar with this name, then the index can be selected here (however 0 is usually a normal value to use) <br> **int Value:** What value to set the trackbar to
 | SETNUMERICCONTROL(string NumericUpDownName, int NumericUpDownID, int Value)      | **string NumericUpDownName:** What NumericUpDown to edit <br> **int NumericUpDownID:** If there are more than one NumericUpDown with this name, then the index can be selected here (however 0 is usually a normal value to use) <br> **int Value:** What value to set the NumericUpDown to
 | SETCOMBOBOXINDEXCONTROL(string ComboBoxName, int ComboBoxID, int Index)      | **string ComboBoxName:** What ComboBox to edit <br> **int ComboBoxID:** If there are more than one ComboBox with this name, then the index can be selected here (however 0 is usually a normal value to use) <br> **int Index:** What index to set the combobox to
+| SETCHECKBOXCONTROL(string CheckboxName, int CheckBoxID, int Index)      | **string CheckboxName:** What Checkbox to edit <br> **int CheckBoxID:** If there are more than one Checkbox with this name, then the index can be selected here (however 0 is usually a normal value to use) <br> **int Index:** What index to set the Checkbox to
+| GETCOMBOBOXLIST(string CheckboxName, int CheckBoxID)      | **string CheckboxName:** What Checkbox to edit <br> **int CheckBoxID:** If there are more than one Checkbox with this name, then the index can be selected here (however 0 is usually a normal value to use)
+| GETTRACKBARVALUE(string TrackbarName, int TrackbarNameID)      | **string TrackbarName:** What Trackbar to edit <br> **int TrackbarID:** If there are more than one Trackbar with this name, then the index can be selected here (however 0 is usually a normal value to use)
+| GETCHECKBOXSTATE(string CheckBoxName, int CheckBoxNameID)      | **string CheckBoxName:** What CheckBox to edit <br> **int CheckBoxID:** If there are more than one CheckBox with this name, then the index can be selected here (however 0 is usually a normal value to use)
 
 As well as some return codes (These are by default commented out, can be found under ServerAPISection.cs):
 
