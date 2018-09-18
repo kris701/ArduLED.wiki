@@ -4,4 +4,4 @@ The instructions page looks like this:
 
 ![Error Loading Image](https://kzfpfq.db.files.1drv.com/y4mzFTAI9jJirNzXyD6tB7jQuY6Ri9lhY2URVGzusiyGysdV8nL3IuhmkRHRF84k94xgQ1Rua1nxlCPPoWoa1OyaWkaadwQPxho497wNIfr69RPn_ywY_aLry9UNe7ssvAxWie4InpzK3tVsOG0go8IOARTQfNpWth7xPBCBpkKFSWh0tqyZBKfoo8DqFDM5Psc3FGjL8vfSUmHpvpuSI5v4Q?width=371&height=660&cropmode=none)
 
-Exacly the same deal as with the Animation Page.
+Exactly the same deal as with the Animation Page.
