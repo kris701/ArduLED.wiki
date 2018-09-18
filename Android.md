@@ -14,5 +14,5 @@
 
 **_Up to date as of version 1.5.2_**
 
-The Android version of ArduLED Remote, can run on every Android version from 6.0 end up (or at least testet on such).
+The Android version of ArduLED Remote, can run on every Android version from 6.0 end up (or at least tested on such).
 To install the app, under Stable Version/ArduLED Remote/Android is a .zip file, containing the .APK file. Simply transfer that file over to your phone, and install it from a file manager. Here is a simple tutorial if you are not sure how to do it: https://www.wikihow.com/Install-APK-Files-from-a-PC-on-Android
