@@ -15,9 +15,9 @@
       - **1.3.5 Optimization:** Made some serius optimization of the Ambilight
       - **1.3.6 Optimization:** Added a new compression method for the Ambilight
       - **1.3.7 Bug fixes:** Arduino IDE could not compile, all of a sudden missing declarations
-   - **1.4 Optimization / Bug fixes:** Serious internal optimization. Added wait until in instructions mode, made made the server more stable
+   - **1.4 Optimization / Bug fixes:** Serious internal optimization. Added wait until in instructions mode, made the server more stable
       - **1.4.1 Bug fixes:** Fixed some issues with ambilight
-      - **1.4.4 New feature:** New mode! Intoducing Animations mode, updating the wiki now
+      - **1.4.4 New feature:** New mode! Introducing Animations mode, updating the wiki now
    - **1.5 New Feature / Bug fixes:** Big update! A new app added! as well as multiple fixes here and there.
       - **1.5.1 Bug fixes / optimizations:** Updates to the app, bug fixes and some optimizations
       - **1.5.2 Bug fixes:** Somehow i have missed the incorrect icon for this long, now shows AL and not AB
