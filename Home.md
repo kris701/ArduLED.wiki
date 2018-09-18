@@ -1,10 +1,10 @@
 Welcome to the ArduLED wiki!
 All you need to know about this program, should all be in this wiki!
-Lets start with a little showof of what this can do:
+Let's start with a little showoff of what this can do:
 
 ![Error Loading Image](https://0qpltq.db.files.1drv.com/y4mhEE8QXQxbzFn5ANx-laXzkeVzTM2PW7I8Sg8YEXgFTot3JMKulcvxONbB6Ws8anFuu_z7_e73EnjYJo9PQGI7lxn-1XkIDghdWR7vGlbp4yWepNND6IAF7tGl5II3A15kCVGQoEumUqgQ_g3vkT5rF11TvA_KnQG0iNXAWyEGqFsg7h2R6btgMJZu4HxOnce_ffBVRQLIR5AQRIune5shw/visualizerlabel.png?psid=1?width=914&height=113&cropmode=none)
 
-The biggest part of this program is its visualizer, it is capable of many diffrent modes, where this one is Wave Beat:
+The biggest part of this program is its visualizer, it is capable of many different modes, where this one is Wave Beat:
 
 ![Error Loading Image](https://1kr9kq.db.files.1drv.com/y4mPk2hdHN0vz59fnA7GLemMRbdroCBroLQYeXfmsSUAHs_J16Sb8kErbKCinPbaQKsQsbQ8aQxe4Cf_yDMKozQaIItuAC8PY84CnR2RbUIaYD8awSG-Uu3oN0xTCpKHnyXPgjczLlmcn3kHZdAI7uC3PXEE8EgFXXnQTm4ehCVf1f_JbNf2AjTYIY8msgXDT-eIQwqKCLfmlHVnTBXPtgNwg/ledwavesample_reduced_optim.gif?psid=1?width=600&height=338&cropmode=none)
 
@@ -16,11 +16,9 @@ The biggest part of this program is its visualizer, it is capable of many diffre
 
 ![Error Loading Image](https://1kr5kq.db.files.1drv.com/y4mGbpQd9OpTTGkLnM4RSZU_5JmUeG9aUU3TV-01GXFZ70xCdlr7LCHBKHLw2snLL9jOz6triJfjO5oUtkVUhJM7xHWpV-b94cqYaBZujd1HWwpCFGD65GSOABBJ9g8MSN-PPlbZW_USY_GgP8qvis1RN34ZmCLCfYJwJJ1uNFJKL3stRyTcsqAjKs7T8mmWOtb_DyGALYb3hRL0bKjZeVJvg/frontpage2optim3.gif?psid=1?width=600&height=338&cropmode=none)
 
-And a video to show it off aswell:
+And a video to show it off as well:
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=wO1lcUYyOJ4
-" target="_blank"><img src="http://img.youtube.com/vi/wO1lcUYyOJ4/0.jpg" 
-alt="Error Loading Image" width="600" height="338" border="10" /></a>
+
 
 ![Error Loading Image](https://0qpktq.db.files.1drv.com/y4mUJLu_pH9rzizFVTlwT_ePOA2yhYWoiGTKeSD4qy6_Gx33yJ0OLEHwV4mVStctPgx7G2Eu44HTF7Jfa6qae1WtQrf3c_mRDRMyZVYgYT28ZQXpOtJrPuwXzvK849C5-aDM4VofmLYTCl_9yrrFaecW8ipFnZQShjeLiQfHMaXuLQzwWiJzEiKuvQyl5XJY6MXP9Fwrmp9Ywtj0rLFUrfcmQ/fadecolorslabel.png?psid=1?width=914&height=113&cropmode=none)
 
