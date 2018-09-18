@@ -20,4 +20,4 @@ This being one of the newest addition to the ArduLED project, i present a mobile
 
 ### Xamarin
 
-The framework that have been used to make this app is Xamarin. Xamarin is a cross platform app development framework that enables to use .net code on Android, IOS and Windows phones. Right now there is an Android version, an IOS version may be made in the future, however it required a mac, and a Windows phone version will most likly not be made, since noone have a Windows phone.
+The framework that have been used to make this app is Xamarin. Xamarin is a cross platform app development framework that enables to use .net code on Android, IOS and Windows phones. Right now there is an Android version, an IOS version may be made in the future, however it required a mac, and a Windows phone version will most likely not be made, since none has a Windows phone
