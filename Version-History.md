@@ -22,3 +22,4 @@
       - **1.5.1 Bug fixes / optimizations:** Updates to the app, bug fixes and some optimizations
       - **1.5.2 Bug fixes:** Somehow i have missed the incorrect icon for this long, now shows AL and not AB
       - **1.5.3 Bug fixes:** Minor bug fixes
+      - **1.5.4 Bug fixes:** Minor bug fixes
