@@ -25,3 +25,4 @@
       - **1.5.4 Bug fixes:** Minor bug fixes
       - **1.5.5 Bug fixes:** Forgot some stuff in the previous bug fixing
       - **1.5.6 Bug fixes:** Fixed an issue with Ambilight
+      - **1.5.7 Bug fixes:** Small bugfixes to Ambilight regarding the bottom line
