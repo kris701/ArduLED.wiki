@@ -1,5 +1,18 @@
 # Versions from 1.5.8 and up
 
+### 1.5.9: Why start bright?
+
+You may be a bit anoyed about the fact that when you start the program and send a setup, it only displays the white debug color, to show what LEDs are active. So thats gonna change now, ofcause only if you have send the setup before, and have it to send it automatically. This is solely a bug fix and optimization update:
+
+ - **Optimization:** If you have started ArduLED before, and set it to automatically send your setup, the program will go to the fade colors section and display that color from the start.
+ - **Bug fixes:** Fixed an issue where the to and from series ID would not be set when using the app.
+ - **Bug fixes:** Fixed an issue where if you had accidentally deleted the Language Packs folder, ArduLED would crash.
+ - **Bug fixes:** Added the new features from last update to the language packs (forgot to do it in the previous update)
+ - **Bug fixes:** Fixed an issue where returning to the Fade Colors page would not set the LEDs to that color.
+ - **Bug fixes:** Fixed an issue where the instructions would not autosave.
+ - **Internal Optimization:** Now loading all the visual elements in the loading screen, to make sure that save files do not get corrupt.
+ - **Internal Optimization:** Now shows the filename of a file that could not be read or saved.
+***
 ### 1.5.8: Make Ambilight Great Again
 
 _(Updates will now be shown in this way, instread of the simple one liner)_
@@ -10,7 +23,7 @@ This update adds some new features, as well as some internal restructuring and b
  - **New Feature:** There is now a button to automatically set the sizes of the Blocks, from the amount of LEDs there is between the From and To series ID values.
  - **Optimization:** The first new feature can improve the performance of the ambilight, as an example i get ~3-5 FPS more from having the Assume % to 50% and Max Variation to 100.
  - **Internal Restructuring:** Some minor restructuring have been made internally, to make the code easyer to understand.
-
+***
 # Versions from 1.0 and up to 1.5.7
 
 - **1.0 Other:** Now keeping track of versions, and restructured file tree
