@@ -7,5 +7,5 @@
 * [Instructions Mode](https://github.com/kris701/ArduLED/wiki/Instructions-Mode) <br>
 * [Ambilight Mode](https://github.com/kris701/ArduLED/wiki/Ambilight-Mode) <br>
 * [Server API](https://github.com/kris701/ArduLED/wiki/Server-API) <br>
-* [Configure Setup](https://github.com/kris701/ArduLED/wiki/Configure-Setup) <br>
 * [Animation Mode](https://github.com/kris701/ArduLED/wiki/Animation-Mode) <br>
+* [General Settings](https://github.com/kris701/ArduLED/wiki/General-Settings) <br>
