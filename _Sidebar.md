@@ -11,6 +11,7 @@
   - [Server API](https://github.com/kris701/ArduLED/wiki/Server-API)
   - [Configure Setup](https://github.com/kris701/ArduLED/wiki/First-Startup)
   - [Animation Mode](https://github.com/kris701/ArduLED/wiki/Animation-Mode)
+  - [General Settings](https://github.com/kris701/ArduLED/wiki/General-Settings)
 - [**Version History**](https://github.com/kris701/ArduLED/wiki/Version-History)
 - [**ArduLED Remote**](https://github.com/kris701/ArduLED/wiki/ArduLED-Remote)
   - [Android](https://github.com/kris701/ArduLED/wiki/Android)
