@@ -1,3 +1,5 @@
+**_Up to date as of version 1.6_**
+
 ### Table of Content
 
 * [Overview](https://github.com/kris701/ArduLED/wiki/General-Settings#overview)
@@ -6,8 +8,6 @@
 * [Other Settings](https://github.com/kris701/ArduLED/wiki/General-Settings#other-settings)
 
 ### Overview
-
-**_Up to date as of version 1.6_**
 
 In this section you can change some general settings, that does not really fit under any of the other sections:
 
