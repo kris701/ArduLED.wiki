@@ -1,3 +1,5 @@
+**_Up to date as of version 1.6_**
+
 ### Table of Content
 
 * [Overview](https://github.com/kris701/ArduLED/wiki/Ambilight-Mode#overview)
@@ -6,8 +8,6 @@
 * [Gamma setting](https://github.com/kris701/ArduLED/wiki/Ambilight-Mode#gamma-setting)
 
 ### Overview
-
-**_Up to date as of version 1.6_**
 
 Ambilight is a feature of ArduLED, that allows you to have a strip of LEDs behind your monitor, that mimics the outer colors of your screen.
 
