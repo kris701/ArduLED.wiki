@@ -1,3 +1,5 @@
+**_Up to date as of version 1.3.3_**
+
 ### Table of Content
 
 * [Overview](https://github.com/kris701/ArduLED/wiki/Performance-of-Visualizer#overview)
@@ -11,7 +13,7 @@
 
 ### Overview
 
-_Up to date as of version 1.3.3 — Tested with an Arduino Nano_
+_Tested with an Arduino Nano at 1M Baud rate_
 
 **On this page, the limits of what the Visualizer can do will be tested, these tests may change over time, as more optimizations gets included!**
 
