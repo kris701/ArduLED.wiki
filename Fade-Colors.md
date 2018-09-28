@@ -1,3 +1,5 @@
+**_Up to date as of version 1.6_**
+
 ### Table of Content
 
 * [Overview](https://github.com/kris701/ArduLED/wiki/Fade-Colors#overview)
@@ -6,8 +8,6 @@
 * [Brightness](https://github.com/kris701/ArduLED/wiki/Fade-Colors#brightness)
 
 ### Overview
-
-**_Up to date as of version 1.6_**
 
 This is the simplest function of the program to use.
 It has five options RGB values, fade speed and fade factor:
