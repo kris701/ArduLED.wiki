@@ -1,3 +1,5 @@
+**_Up to date as of version 1.6_**
+
 ### Table of Content
 
 * [Overview](https://github.com/kris701/ArduLED/wiki/Main-Menu#overview)
@@ -6,8 +8,6 @@
 * [Auto Hide](https://github.com/kris701/ArduLED/wiki/Main-Menu#auto-hide)
 
 ### Overview
-
-**_Up to date as of version 1.6_**
 
 The main menu is the screen you will be meet with first when you press the **ArduLED button**. It should be said that every time you press the ArduLED button, the program automatically saves your current settings, this does not include such things as setups and instructions.
 
