@@ -1,3 +1,5 @@
+**_Up to date as of version 1.6_**
+
 ### Table of Content
 
 * [What you need](https://github.com/kris701/ArduLED/wiki/Requirements-and-setup#what-you-need)
@@ -7,8 +9,6 @@
 * [Current knows supported micro controllers](https://github.com/kris701/ArduLED/wiki/Requirements-and-setup#current-known-supported-microcontrollers)
 
 ## What you need
-
-**_Up to date as of version 1.6_**
 
 The requirements for this program is very simple.
 
