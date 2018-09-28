@@ -1,11 +1,11 @@
+**_Up to date as of version 1.5.1_**
+
 ### Table of Content
 
 * [Overview](https://github.com/kris701/ArduLED/wiki/Animation-Mode#overview)
 * [Basic Settings](https://github.com/kris701/ArduLED/wiki/Animation-Mode#basic-settings)
 
 ### Overview
-
-**_Up to date as of version 1.5.1_**
 
 This mode enables you to design your own animations with your LEDs, which can look really cool, in a setup like this:
 
