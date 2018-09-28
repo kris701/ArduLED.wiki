@@ -7,10 +7,12 @@
 
 ### Overview
 
+**_Up to date as of version 1.6_**
+
 This is the simplest function of the program to use.
 It has five options RGB values, fade speed and fade factor:
 
-![](https://wtvrtg.db.files.1drv.com/y4mmOz3rrEAaU-n8Fif86h1sRmE1aGd3a2czC73jkRsTkTw8ssHsKnwFSEnDAfFX_vytrIk6vcdIAQ4poeA9ZtS2K0gUz-xOxTArkNngCECoYEPvti2DM7_ZcFhPsKVq-VrM3HmHsMvHqyd9W58scYTgbkDI2wo5FetVs0SO581nTczjDU_z3vZYtE5Amri-1y2AmCJfNnP0lGwmqM_JhymGg/fadecolorssample.gif?psid=1)
+![](https://wxwzoq.db.files.1drv.com/y4mndIVjXAmmc25dgN3xZOsYZVWdO24J_EVvady7qYlfbpc_cEh55axa2-yGtzKjQSb1pa6Paj1kdRxbskIgyGwyiJj4ES4Ld6eGqwaUsxttqoNhSFGUMOUpeeZB0v8mKAzpB5jIpFIu6uknptTudXY33K8DBGXfVewRS-511l0ve4ooY2CUMw7NTucwLXtfQcpx2dY6IpkqE2vDDrMZtq0DA?psid=1?width=387&height=243&cropmode=none)
 
 ### RGB Values
 
