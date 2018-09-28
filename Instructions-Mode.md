@@ -8,9 +8,11 @@
 
 ### Overview
 
+**_Up to date as of version 1.6_**
+
 In this mode, you can make a set of instructions for the LEDs to be run in the background. 
 
-![](https://vnvxqq.db.files.1drv.com/y4mpyK0kCNIRTRnJ6IVGdnW75CsWHQAt21Ehxo65YlIRrKPm8UrmxFpJEoLRUH20_jfcQFxIjRYVGx3xCxezYid0BDNrxVC1P9AbAAmEt8JT9wW4VKamXDKIUrOxY8eLRahip0hE0hQ2jUobY9jofYsy60cZsZJ38bF6Y5lgbKBeCBxXOHhSzA32yxQite9Ty6efjGIhdjiN2e7emPjmhx_nw/instructionsmodegif.gif?psid=1)
+![](https://vnvxqq.db.files.1drv.com/y4myZHhXU-8VcDnkHQ3XfDVO_jaTW8fBVv24ym7kzxGVUNORwoC3-w887-IfJ5Oiuvpd_ZYgkLrgvuJXKhrZvsC1zc7ckrK7JoppFmqS4F0O_Vq0tyzGJvYXF_Q_rgVeqP4yCZIeL14zHdFbwOFC6nasN3IQ2QJk1kIgknHKW6OJoen4qqc0Llu5RrP8IH1-5DwW9E69nNl0VHoV9QxdJp01w?psid=1?width=600&height=539&cropmode=none)
 
 ### Adding Items
 
