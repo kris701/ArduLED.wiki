@@ -1,3 +1,5 @@
+**_Up to date as of version 1.5.1_**
+
 ### Table of Content
 
 * [Overview](https://github.com/kris701/ArduLED/wiki/ArduLED-Remote#overview)
@@ -13,8 +15,6 @@
   - [_Connection Settings_](https://github.com/kris701/ArduLED/wiki/(Android)-Connection-Settings)
 
 ### Overview
-
-**_Up to date as of version 1.5.1_**
 
 This being one of the newest addition to the ArduLED project, i present a mobile app, that acts as a remote. It is using the Server API, to connect to ArduLED with an IP, and from there off control ArduLED.
 
