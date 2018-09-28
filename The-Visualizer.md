@@ -1,3 +1,5 @@
+**_Up to date as of version 1.6_**
+
 ### Table of Content
 
 * [Overview](https://github.com/kris701/ArduLED/wiki/The-Visualizer#overview)
@@ -14,8 +16,6 @@
    * [Full Spectrum](https://github.com/kris701/ArduLED/wiki/The-Visualizer#full-spectrum)
 
 ### Overview
-
-**_Up to date as of version 1.6_**
 
 The visualizer is by far the most advanced part of this project. However that also means that you can make some fairly advanced stuff with it.
 
