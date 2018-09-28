@@ -1,3 +1,5 @@
+**_Up to date as of version 1.6_**
+
 ### Table of Content
 
 * [Overview](https://github.com/kris701/ArduLED/wiki/Server-API#overview)
@@ -6,8 +8,6 @@
 * [The API Commands](https://github.com/kris701/ArduLED/wiki/Server-API#the-api-commands)
 
 ### Overview
-
-**_Up to date as of version 1.6_**
 
 A new feature is a server API, so that you can make a program yourself, that can use the features of ArduLED.
 
