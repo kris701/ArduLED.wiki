@@ -1,5 +1,17 @@
 # Versions from 1.5.8 and up
 
+### 1.6: How about my baud rate?
+
+There have been a lot of settings, thats a bit misplaced in their sections. Such as the connect part thats in the main menu. This update takes care of that, by adding a new menu, called General Settings. This menu contains some settings from difrent sections, and now also an option to change the baud rate at runtime.
+
+ - **New Feature:** General settings menu added!
+ - **New Feature:** Can now set baud rate at runtime.
+ - **New Feature:** It is now an option to start the autoloaded animation/instructions at startup.
+ - **New Feature:** It is now possable to choose what section to open at startup, instead of it having to be the fade colors section.
+ - **Bug fixes:** Fixed an issue where Animations and Instructions would not autosave.
+ - **Internal Changes:** The names of the controls that have been moved to the General Settings section, have been changed.
+
+***
 ### 1.5.9: Why start bright?
 
 You may be a bit anoyed about the fact that when you start the program and send a setup, it only displays the white debug color, to show what LEDs are active. So thats gonna change now, ofcause only if you have send the setup before, and have it to send it automatically. This is solely a bug fix and optimization update:
