@@ -16,13 +16,13 @@ There is a preset number of commands to choose from, which are listed here:
 
 | Command | Function |
 | --------------------------------------- |:-------------:|
-| [GETTOTALLEDCOUNT()](https://github.com/kris701/ArduLED/wiki/GETTOTALLEDCOUNT()) | Gets the current total LED count in the currently send setup
-| GETSERVERNAME() | Gets the name of the server
-| FADECOLOR(bool FromZero, int FromID, int ToID, int R, int G, int B, int FadeSpeed, int FadeFactor) | **bool FromZero:** If the program is to first set the LEDs to RGB code 0 0 0, before sending the desired colors **int FromID:** From what Software ID to start from **int ToID:** To what Software ID to go to **int R:** The color code for Red (0-255) **int G:** The color code for Green (0-255) **int B:** The color code for Blue (0-255) **int FadeSpeed:** The speed in ms it takes for each color jump (see the Fade Colors section for more info) **int FadeFactor:** The factor of how hard to make each color jump (the value 10 would be equal to a fade factor of 0.1) (see the Fade Colors section for more info)
-| INDIVIDUALCOLOR(int Pin, int ID, int R, int G, int B) | **int Pin:** The Pin on your Arduino that the LED string is connected to **int ID:** What Hardware ID to use **int R:** The color code for Red (0-255) **int G:** The color code for Green (0-255) **int B:** The color code for Blue (0-255)
-| VISUALIZER(bool StartVisualizer, bool StopVisualizer, string ConfigName) | **bool StartVisualizer:** Tells to start the visualizer **bool StopVisualizer:** Tells to stop the visualizer **string ConfigName:** The name of the.txt file to use as a visualizer configuration
-| GETVISUALIZERCONFIGS() | Gets the name of all the current config files in the visualizer config folder.
-| AMBILIGHT(bool StartAmbilight, bool StopAmbilight, bool ShowOrHideBlocks, bool AutosetOffsets, string ConfigName) | **bool StartAmbilight:** Tells to start the ambilight **bool StopAmbilight:** Tells to stop the ambilight **bool ShowOrHideBlocks:** Shows or hides the blocks is set to true **bool AutosetOffsets:** Outsets offsets **string ConfigName:** The name of the.txt file to use as a ambilight configuration
+| [GETTOTALLEDCOUNT Method](https://github.com/kris701/ArduLED/wiki/(ServerAPI)-GETTOTALLEDCOUNT()) | Gets the current total LED count in the currently send setup
+| [GETSERVERNAME Method](https://github.com/kris701/ArduLED/wiki/(ServerAPI)-GETSERVERNAME()) | Gets the name of the server
+| [FADECOLOR Method](https://github.com/kris701/ArduLED/wiki/(ServerAPI)-FADECOLOR-Method) | This command can be used to make the LEDs fade.
+| [INDIVIDUALCOLOR Method](https://github.com/kris701/ArduLED/wiki/(ServerAPI)-INDIVIDUALCOLOR-Method) | This command can be used to set the color of individual LEDs.
+| [VISUALIZER Method](https://github.com/kris701/ArduLED/wiki/(ServerAPI)-VISUALIZER-Method) | This command can be used to start, stop and configure the visualizer.
+| [GETVISUALIZERCONFIGS Method](https://github.com/kris701/ArduLED/wiki/(ServerAPI)-GETVISUALIZERCONFIGS-Method) | This command can be used to get the names of saved config files for the visualizer.
+| [AMBILIGHT  Method](https://github.com/kris701/ArduLED/wiki/(ServerAPI)-AMBILIGHT-Method) | This command can be used for limited control over the ambilight section.
 | GETAMBILIGHTCONFIGS() | Gets the name of all the current config files in the ambilight config folder.
 | ANIMATION(bool StartAnimation, bool StopAnimation, bool LoopState, string ConfigName | **bool StartAnimation:** Tells to start the Animation **bool StopAnimation:** Tells to stop the Animation **bool LoopState:** Tells whether to loop the animation or not **string ConfigName:** The name of the.txt file to use as a Animation configuration
 | GETANIMATIONCONFIGS() | Gets the name of all the current config files in the animations config folder.
