@@ -12,4 +12,4 @@ This command can be used to get the total amount of LEDs in the current setup.
 
 ## Return value
 
-**Type:** Int (String format)
+**Type:** Int (String format) (fx a return value could be "154" in string format)
