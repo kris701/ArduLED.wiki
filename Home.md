@@ -34,4 +34,4 @@ Setup instructions that the LEDs should run! Fade between colors, and make a fan
 
 ![Error Loading Image](https://1krqkq.db.files.1drv.com/y4mYeQupPYNuVqirWLW74Jhngl3E_CgNbv2ZFbE-7kYm9F1c3TT5Bh-m8c6JOX-haSk2XHJDVSn-X9SGItNDvxyzFXqKpICi3F4e4Apv1j3zCBDaE9B8aNwiJzcvpET7YTvt7hNNeOY1R9EEVeb1M7SdOhnBxSdq-2KCVlR3-pSHFAgzZfQ6FfjKP4MkLNzxtAff-4SwOR3fHb_OKXCO84Nkg/instructionsmodesample_reduced_optimized.gif?psid=1?width=600&height=338&cropmode=none)
 
-Have fun! & i you liked it, feel free to support us via patreon: https://www.patreon.com/ArduLed 
+Have fun! Also, if you liked it, feel free to support us via patreon: https://www.patreon.com/ArduLed 
