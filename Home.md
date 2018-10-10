@@ -14,11 +14,13 @@ The biggest part of this program is its visualizer, it is capable of many differ
 
 ![Error Loading Image](https://1kr7kq.db.files.1drv.com/y4mdFxiagw1pwWtG6cXL2ucEy6nO9w6Nccmnw_Y9A-0i2NCzEeTMVhvC7OagVQhPBO4X6awCULWlzQ8Xz1SzmbV2mzITVINyiOwkg6i-B_d-w6AXCnw6X2Y2BytkRaVGnxdbSAvDWebvEDkvnxTItKsT-bV2_PlVgpTAoulFp45hsCqy-32Yhv7tQlB9bELrrSqSGa5qUy0lz9aXA_wiCcX0A/frontpage1optim3.gif?psid=1?width=600&height=338&cropmode=none)
 
-![Error Loading Image](https://1kr5kq.db.files.1drv.com/y4mGbpQd9OpTTGkLnM4RSZU_5JmUeG9aUU3TV-01GXFZ70xCdlr7LCHBKHLw2snLL9jOz6triJfjO5oUtkVUhJM7xHWpV-b94cqYaBZujd1HWwpCFGD65GSOABBJ9g8MSN-PPlbZW_USY_GgP8qvis1RN34ZmCLCfYJwJJ1uNFJKL3stRyTcsqAjKs7T8mmWOtb_DyGALYb3hRL0bKjZeVJvg/frontpage2optim3.gif?psid=1?width=600&height=338&cropmode=none)
+![Error Loading Image](https://ldowiq.db.files.1drv.com/y4mg2i4Np3VwKGWecaaocxaId2XT_N3Id-7UpW_xNmZE8mB0P53FznU2wdjUVuGbQ62elrDtULiumyAw2kF4EsEzJ7ymEVHlGnDGWZpl2i7F6BKnaVAcyU5x4En9cYhdz_DUaYSImldd7g77Pw1eFFKCq6TF9y81UFTYGs0PAEeQZrckg8s1he6FFfIBYJd4HVX6bNVoe6FmPLqbD0onA8ehQ?psid=1?width=600&height=338&cropmode=none)
 
 And a video to show it off as well:
 
-
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=wO1lcUYyOJ4
+" target="_blank"><img src="http://img.youtube.com/vi/wO1lcUYyOJ4/0.jpg" 
+alt="Error Loading Image" width="600" height="338" border="10" /></a>
 
 ![Error Loading Image](https://0qpktq.db.files.1drv.com/y4mUJLu_pH9rzizFVTlwT_ePOA2yhYWoiGTKeSD4qy6_Gx33yJ0OLEHwV4mVStctPgx7G2Eu44HTF7Jfa6qae1WtQrf3c_mRDRMyZVYgYT28ZQXpOtJrPuwXzvK849C5-aDM4VofmLYTCl_9yrrFaecW8ipFnZQShjeLiQfHMaXuLQzwWiJzEiKuvQyl5XJY6MXP9Fwrmp9Ywtj0rLFUrfcmQ/fadecolorslabel.png?psid=1?width=914&height=113&cropmode=none)
 
