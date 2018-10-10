@@ -1,6 +1,6 @@
 Welcome to the ArduLED wiki!
 All you need to know about this program, should all be in this wiki!
-Let's start with a little showoff of what this can do:
+Let's start with a little showoff of what it can do:
 
 ![Error Loading Image](https://0qpltq.db.files.1drv.com/y4mhEE8QXQxbzFn5ANx-laXzkeVzTM2PW7I8Sg8YEXgFTot3JMKulcvxONbB6Ws8anFuu_z7_e73EnjYJo9PQGI7lxn-1XkIDghdWR7vGlbp4yWepNND6IAF7tGl5II3A15kCVGQoEumUqgQ_g3vkT5rF11TvA_KnQG0iNXAWyEGqFsg7h2R6btgMJZu4HxOnce_ffBVRQLIR5AQRIune5shw/visualizerlabel.png?psid=1?width=914&height=113&cropmode=none)
 
