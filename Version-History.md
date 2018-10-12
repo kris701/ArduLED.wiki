@@ -1,5 +1,15 @@
 # Versions from 1.5.8 and up
 
+### 1.6.1: Pedal to the metal
+
+ - **New Feature:** If there have been set a page to jump to at the start, ArduLED will also autohide itself (if you have that setting checked)
+ - **Optimization:** Speeded the serial protocol up, you should see a improvement in speeds in some modes.
+ - **Other:** Moved the auto hide checkbox under general settings.
+ - **Internal Optimization:** Added some enums for the modes on the Arduino side.
+ - **Internal Optimization:** Modulized the serial protocol, to make it easier to understand and to use in other projects.
+
+***
+
 ### 1.6: How about my baud rate?
 
 There have been a lot of settings, thats a bit misplaced in their sections. Such as the connect part thats in the main menu. This update takes care of that, by adding a new menu, called General Settings. This menu contains some settings from difrent sections, and now also an option to change the baud rate at runtime.
