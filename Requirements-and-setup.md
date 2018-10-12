@@ -26,7 +26,7 @@ The main limits when it comes to the amount of LEDs you can run, depends on what
 
 The pins that are supported are preset to pin 0 to 7. (These can be changed if desired in the.ino file)
 
-## How do i set it up?
+## How do I set it up?
 
 A setup could look like this:
 
@@ -34,9 +34,9 @@ A setup could look like this:
 
 Were the data pin could be on any of the pins from 0-7
 
-## Do i need to configure anything in the.ino file?
+## Do I need to configure anything in the.ino file?
 
-From a normal standpoint, no, all configurations for the strips are done from the PC. If you want to run more LEDs using a different Arduino with more than 2kb of memory, you can change all the default macros in the top of the.ino file.
+All configurations for the strips are done from the PC. If you want to run more LEDs using a different Arduino with more than 2kb of memory, you can change all the default macros in the top of the.ino file.
 
 ## Current known supported micro controllers
 
@@ -44,4 +44,4 @@ From a normal standpoint, no, all configurations for the strips are done from th
  - Arduino Uno (1M Baud rate)
  - Arduino Due (250000 Baud rate)
 
-If you try to use a micro controller that cannot run at 1M baud rate, you can change the baud rate under the General Settings section. On the arduino side, one of the first lines that says BaudRate can be changed to the desired baud rate.
+If you try to use a micro controller that cannot run at 1M baud rate, you can change the baud rate under the General Settings section. On the Arduino side, one of the first lines that says BaudRate can be changed to the desired baud rate.
