@@ -1,18 +1,18 @@
 **_Up to date as of version 1.6_**
 
-The first thing you will see as you start ArduLED, is a loading screen like this one:
+The first thing you will see as you start ArduLED, is a loading screen like below:
 
 ![](https://vnvvqq.db.files.1drv.com/y4mxhjdSGGY-cRCyQyMhgWBFN8vxiUSJa6lgnonevluT5riVpswoaBPi7VaAHu0lHgxAmEFy46fOFj78bhdX_z9WFhQFccWGynyQGViz2zOqi6ogMMxrF173_13o2dqGXyRJ-hnpOFxrlhEzUmK5GUvoKdn4rulb7ZhamatfOuqHvbCDUsMkl0bp6LSqaJaGGTWmjA7BH4tLfzHFFzL9Xma1A/loadingscreengif.gif?psid=1)
 
-When it fades away, after it have loaded the program, a little box will appear up in the right corner of your screen:
+When it fades away, after the program has loaded, a box will appear up in the upper right corner of your screen:
 
 ![](https://vtvktg.db.files.1drv.com/y4m3nYvS1mX0ScRl1w9pE-mZs3JHcf5HjRbwtSPdjrJffHYboQk0JfYf-_qicR3P9p0K2PeWv1eI-tMqlbbr_Kpc3mLlVyoSaE6HFy6kEE0WLiONab-OUIpUlEROPLPUXOB6vjQn84LtQZeeC3XNZMCIBzKjIDGyXEVfGAGM0Cai4SvBopmwFlTudXwpzB7ncivEtGTYvnS0hkkJr_Z5Q0R7w/menubuttonshow.gif?psid=1)
 
-This is the menu button of the program, if you have not startet it before, it will direct you to the General Settings Section:
+This is the menu button of the program, if it's your first time running, it will direct you to the General Settings Section:
 
 ![](https://ycoazg.db.files.1drv.com/y4mQDtJZfKmpaV62SSayQx3qshOGg6iJj9KJWQTOt2mVm7wBh7yVZapH-CbRDJOiQTApCPpRpXuiTek0Xjc4r_TqqEotk7yb5C41r1g0OWwAvFPzn39se9FTsbMiK9_wu_hO1h3LTvZ_pIqLEP-QD-5VWWarJRM8l6FDcNWFN0dxKsX2OE0d36Ph2_F6R5d6Rpekm1FHZGaGDPwZOdPOgrTqg?psid=1?width=600&height=478&cropmode=none)
 
-Here the first thing you should do, is connected to the COM port, that your Arduino is on. After you have pressed connect, a configuration screen will pop up after the PC have received a signal from the Arduino:
+the first thing you should do, is connected to the COM port, that your Arduino is on. After you have pressed connect, a configuration screen will pop up after the PC have received a signal from the Arduino:
 
 ![](https://kgwkfg.db.files.1drv.com/y4m1OV3E4stdw_WP4JamMxt-O80aitwUg1ZeP79pmfwK_91JNUq8amNBExFH4tF4HbzdjzYP6u5_6uSuI9OhSneWdS96xtX7In4JtUSFRJkXKCuzx4aOYpibg9ro9GI999soWxtS_m0bPOpbTA8AJU98bR11gSxBkaQmG2wkYSgJjOMfML7YVmyemdNpgGjlmwTp_kVdJIhW6TYJ_OvqKP5Vw?psid=1?width=600&height=297&cropmode=none)
 <br> _(this is a sample of my own setup)_
