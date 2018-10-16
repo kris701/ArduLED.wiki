@@ -24,4 +24,4 @@ This program supports multiple languages, which can be changed at run time. Its 
 
 ### Auto Hide
 
-The **Auto Hide Checkbox** enables ArduLED to become invisible when minimized. It can get back by pressing on the icon in the taskbar, or by tabbing into it.
+The **Auto Hide Checkbox** enables ArduLED to become invisible when minimized. It can be reopened by pressing on the icon in the taskbar, or by tabbing into it.
