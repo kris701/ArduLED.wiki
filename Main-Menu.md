@@ -9,7 +9,7 @@
 
 ### Overview
 
-The main menu is the screen you will be meet with first when you press the **ArduLED button**. It should be said that every time you press the ArduLED button, the program automatically saves your current settings, this does not include such things as setups and instructions.
+To access the main menu press the **ArduLED button**. It should be said that every time you press the ArduLED button, the program automatically saves your current settings, this does not include such things as setups and instructions.
 
 ![Error Loading Image](https://wxwzoq.db.files.1drv.com/y4mndIVjXAmmc25dgN3xZOsYZVWdO24J_EVvady7qYlfbpc_cEh55axa2-yGtzKjQSb1pa6Paj1kdRxbskIgyGwyiJj4ES4Ld6eGqwaUsxttqoNhSFGUMOUpeeZB0v8mKAzpB5jIpFIu6uknptTudXY33K8DBGXfVewRS-511l0ve4ooY2CUMw7NTucwLXtfQcpx2dY6IpkqE2vDDrMZtq0DA?psid=1?width=384&height=240&cropmode=none)
 
