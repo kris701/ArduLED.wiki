@@ -14,8 +14,7 @@ To access the main menu press the **ArduLED button**. It should be said that eve
 ![Error Loading Image](https://wxwzoq.db.files.1drv.com/y4mndIVjXAmmc25dgN3xZOsYZVWdO24J_EVvady7qYlfbpc_cEh55axa2-yGtzKjQSb1pa6Paj1kdRxbskIgyGwyiJj4ES4Ld6eGqwaUsxttqoNhSFGUMOUpeeZB0v8mKAzpB5jIpFIu6uknptTudXY33K8DBGXfVewRS-511l0ve4ooY2CUMw7NTucwLXtfQcpx2dY6IpkqE2vDDrMZtq0DA?psid=1?width=384&height=240&cropmode=none)
 
 ### Changing Modes
-
-First of as described in [the First Startup section](https://github.com/kris701/ArduLED/wiki/First-Startup) you need to connect to the Arduino that you are using. When you have connected, and send the setup, you are then allowed to change modes. This is done by pressing the **combo box right under the Mode label**, where a set of different options are then given. You can then select one, and a menu for that mode will appear.
+As described in [the First Startup section](https://github.com/kris701/ArduLED/wiki/First-Startup) you need to connect to the Arduino that you are using. When you have connected, and send the setup, you are then allowed to change modes. This is done by pressing the **combo box right under the Mode label**, where a set of different options are then given. You can then select one, and a menu for that mode will appear.
 
 ### Changing Languages
 
