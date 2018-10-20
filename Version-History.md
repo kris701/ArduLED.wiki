@@ -1,5 +1,11 @@
 # Versions from 1.5.8 and up
 
+### 1.6.2: The widest of Screens
+
+ - **New Feature:** It is now possable to use the virtual screen (all your screen together) in ambilight. This is done by setting the chossen screen to 0, wich is the virtual screen.
+
+***
+
 ### 1.6.1: Pedal to the metal
 
  - **New Feature:** If there have been set a page to jump to at the start, ArduLED will also autohide itself (if you have that setting checked)
