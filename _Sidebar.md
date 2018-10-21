@@ -28,3 +28,4 @@
   - [Visualizer](https://github.com/kris701/ArduLED/wiki/Performance-of-Visualizer)
   - [Ambilight](https://github.com/kris701/ArduLED/wiki/Performance-of-Ambilight)
 - [**Server API**](https://github.com/kris701/ArduLED/wiki/Server-API)
+- [**Contributors**](https://github.com/kris701/ArduLED/wiki/Contributors)
