@@ -9,6 +9,8 @@
 ### Overview
 
 Here is a full list of all the server API commands.
+for arduled to understand the command every command should end with $. For example: client.print(GETTOTALLEDCOUNT() + "$")
+
 
 ### Server API commands
 
